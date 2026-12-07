@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm');
-const files=['core','figs','c6a','c6b','c7a','c7b','c7c'].map(f=>fs.readFileSync('src/'+f+'.js','utf8')).join('\n')+'\n;globalThis.__U=UNITS;globalThis.__chk=checkAns;globalThis.__parse=parseAns;';
+const files=['core','figs','c6a','c6b','c7a','c7b','c7c','c_add'].map(f=>fs.readFileSync('src/'+f+'.js','utf8')).join('\n')+'\n;globalThis.__U=UNITS;globalThis.__chk=checkAns;globalThis.__parse=parseAns;';
 const ctx={console,Math,Object,String,Number,Array,Set,JSON,isFinite,parseFloat};vm.createContext(ctx);vm.runInContext(files,ctx);
 const U=ctx.__U;let nl=0,ng=0,errs={};
 const bad=s=>/NaN|undefined(?! slope)|Infinity|\[object|null|[^−\w]-\d/.test(s);

@@ -66,3 +66,17 @@ function CY(r,h,cone){const s=svgo(220,200);return s+(cone?`<polygon class="sh" 
 // simple data table HTML
 const TB=(h,rows)=>`<table class="dt"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table>`;
 const XY=(xs,ys,xl='x',yl='y')=>`<table class="dt xy"><tr><th>${xl}</th>${xs.map(x=>`<td>${x}</td>`).join('')}</tr><tr><th>${yl}</th>${ys.map(x=>`<td>${x}</td>`).join('')}</tr></table>`;
+// tape diagram: rows=[{p:[{t:'x',w:1,c:0}], tot:'28'}]
+function TAPE(rows,unit=44){const len=r=>r.p.reduce((a,p)=>a+(p.w||1),0);const W=Math.max(...rows.map(len))*unit+24;const H=rows.length*70;let s=svgo(W,H,'tape');
+ rows.forEach((r,i)=>{let x=12;const y=8+i*70;r.p.forEach(p=>{const w=(p.w||1)*unit;s+=`<rect class="sh ${p.c?'s2':''}" x="${x}" y="${y}" width="${w}" height="34" rx="3"/><text class="lb b" x="${x+w/2}" y="${y+22}" text-anchor="middle">${p.t}</text>`;x+=w});
+ if(r.tot!=null)s+=`<path class="ln" d="M12 ${y+40}v8H${x}v-8"/><text class="lb b" x="${(12+x)/2}" y="${y+64}" text-anchor="middle">${r.tot}</text>`});return s+'</svg>'}
+// balanced hanger: L and R are arrays of 'x' (unknown triangle) or numbers (squares)
+function HANG(L,R,lab='x'){const W=360,rows=Math.ceil(Math.max(L.length,R.length,1)/3);const H=96+rows*40;let s=svgo(W,H,'hang');
+ s+=`<path class="ax" d="M180 4v16M50 20h260M90 20v40M270 20v40" fill="none"/><circle class="dot" cx="180" cy="20" r="4"/>`;
+ const side=(items,cx)=>{items.forEach((it,k)=>{const col=k%3,row=Math.floor(k/3),n=Math.min(3,items.length-row*3),x=cx+(col-(n-1)/2)*42,y=82+row*40;
+  s+=it==='x'?`<polygon class="sh s2" points="${x},${y-18} ${x+17},${y+14} ${x-17},${y+14}"/><text class="lb b" x="${x}" y="${y+10}" text-anchor="middle">${lab}</text>`:`<rect class="sh" x="${x-16}" y="${y-16}" width="32" height="32" rx="3"/><text class="lb b" x="${x}" y="${y+5}" text-anchor="middle">${it}</text>`});
+  s+=`<line class="ax" x1="${cx}" y1="60" x2="${cx}" y2="64"/>`};side(L,90);side(R,270);return s+'</svg>'}
+// segmented bar graph: groups=[{lab,parts:[a,b]}], names=['Yes','No']
+function SBAR(groups,names){const W=360,H=groups.length*52+40;let s=svgo(W,H,'sbar');groups.forEach((g,i)=>{const t=g.parts.reduce((a,b)=>a+b,0),y=10+i*52;let x=90;s+=`<text class="lb b" x="82" y="${y+24}" text-anchor="end">${g.lab}</text>`;
+ g.parts.forEach((p,k)=>{const w=p/t*250;s+=`<rect class="${k?'sh s2':'bar'}" x="${x}" y="${y}" width="${w}" height="36"/>`;if(w>34)s+=`<text class="lb b" x="${x+w/2}" y="${y+23}" text-anchor="middle" style="fill:${k?'var(--ink)':'#fff'}">${Math.round(p/t*100)}%</text>`;x+=w})});
+ const ly=H-16;s+=`<rect class="bar" x="90" y="${ly-10}" width="12" height="12"/><text class="lb sm" x="106" y="${ly}">${names[0]}</text><rect class="sh s2" x="180" y="${ly-10}" width="12" height="12"/><text class="lb sm" x="196" y="${ly}">${names[1]}</text>`;return s+'</svg>'}

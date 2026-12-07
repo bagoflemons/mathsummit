@@ -1,0 +1,1285 @@
+[m6u7 L1 g0] Which equation matches the tape diagram?
+   ANS: 3x = 30   (opts: 30x = 3 ; 3x = 30 ; x + 3 = 30 ; x ÷ 3 = 30)
+   EX: There are 3 equal pieces labeled x that make 30, so 3x = 30 (x = 10).
+[m6u7 L1 g1] Use the tape diagram. What is the value of x?
+   ANS: 11 (11)
+   EX: x + 4 = 15, so x = 15 − 4 = 11.
+[m6u7 L1 g2] The hanger is balanced. Each triangle weighs x. What is x?
+   ANS: 2 (2)
+   EX: Left: 2x. Right: 1 + 3 = 4. So 2x = 4 and x = 2.
+[m6u7 L1 g3] Which equation describes this balanced hanger?
+   ANS: x + 1 = 4   (opts: x − 1 = 4 ; x = 4 + 1 ; 1x = 4 ; x + 1 = 4)
+   EX: Left side: one x and a 1. Right side: 4. So x + 1 = 4.
+[m6u7 L1 g4] Which value makes 3x = 15 true?
+   ANS: 5   (opts: 7 ; 5 ; 4 ; 6)
+   EX: Test it: 3 · 5 = 15. ✓
+[m6u7 L1 g5] Solve: 3x = 2 . (Your answer can be a fraction.)
+   ANS: 2/3 (0.666666667)
+   EX: Divide both sides by 3: x = 2 ÷ 3 = (2/3).
+[m6u7 L1 g6] A hanger is balanced. You take 3 off the left side. What must you do to keep it balanced?
+   ANS: Take 3 off the right side too   (opts: Take 3 off the left side again ; Add 3 to the right side ; Nothing ; Take 3 off the right side too)
+   EX: Doing the same thing to both sides keeps it balanced.
+[m6u7 L2 g0] Solve: x + 30 = 40 
+   ANS: 10 (10)
+   EX: Subtract 30 from both sides: x = 40 − 30 = 10.
+[m6u7 L2 g1] Solve: x − 8 = 30 
+   ANS: 38 (38)
+   EX: Add 8 to both sides: x = 30 + 8 = 38.
+[m6u7 L2 g2] Solve: 8x = 96 
+   ANS: 12 (12)
+   EX: Divide both sides by 8: x = 96 ÷ 8 = 12.
+[m6u7 L2 g3] Solve: (5/6)x = 10
+   ANS: 12 (12)
+   EX: Multiply both sides by the reciprocal (6/5): x = 10 · (6/5) = 12.
+[m6u7 L2 g4] Solve: x + 5.6 = 15.4 
+   ANS: 9.8 (9.8)
+   EX: Subtract 5.6: x = 15.4 − 5.6 = 9.8.
+[m6u7 L2 g5] Solve: x ÷ 3 = 3 
+   ANS: 9 (9)
+   EX: Multiply both sides by 3: x = 3 · 3 = 9.
+[m6u7 L2 g6] Is x = 5 a solution to 5x + 6 = 26 ?
+   ANS: No   (opts: Yes ; No)
+   EX: Substitute: 5·5 + 6 = 31. That is not 26, so no.
+[m6u7 L2 g7] Jada had some stickers. After her friend gave her 12 more, she had 36. Which equation fits?
+   ANS: x + 12 = 36   (opts: x − 12 = 36 ; x + 36 = 12 ; 12x = 36 ; x + 12 = 36)
+   EX: "Some stickers" is x. Adding 12 gives 36: x + 12 = 36, so x = 24.
+[m6u7 L3 g0] 5 identical pens cost $20.40. How much does one pen cost (in dollars)?
+   ANS: $4.08 (4.08)
+   EX: Let p = cost of one pen. 5p = 20.4, so p = 20.4 ÷ 5 = $4.08.
+[m6u7 L3 g1] What is 20% of 40?
+   ANS: 8 (8)
+   EX: 20% = 0.2. 0.2 × 40 = 8.
+[m6u7 L3 g2] 10 is 50% of what number?
+   ANS: 20 (20)
+   EX: 0.5 · x = 10, so x = 10 ÷ 0.5 = 20.
+[m6u7 L3 g3] What percent of 200 is 40?
+   ANS: 20 (20)
+   EX: 40 ÷ 200 = 0.2 = 20%.
+[m6u7 L3 g4] A movie is 58 minutes long. Noah has watched some of it and has 52 minutes left. Which equation finds w, the minutes watched?
+   ANS: w + 52 = 58   (opts: 52w = 58 ; w + 58 = 52 ; w + 52 = 58 ; w − 52 = 58)
+   EX: Watched + left = total: w + 52 = 58, so w = 6.
+[m6u7 L3 g5] A recipe uses 7 cups of flour per batch. Kai used 70 cups. Which equation finds b, the number of batches?
+   ANS: 7b = 70   (opts: b + 7 = 70 ; b ÷ 7 = 70 ; 7b = 70 ; 70b = 7)
+   EX: Cups per batch × batches = total cups: 7b = 70, so b = 10.
+[m6u7 L3 g6] Find 5% of 60. (Hint: build it from 10% and 5%.)
+   ANS: 3 (3)
+   EX: 10% of 60 is 6, 5% is 3. 5% = 0.05 × 60 = 3.
+[m6u7 L4 g0] Which expression is equivalent to 2(x + 2) ?
+   ANS: 2x + 4   (opts: 2x + 4 ; x + 4 ; 2x + 2 ; 4x)
+   EX: Distribute: 2·x + 2·2 = 2x + 4.
+[m6u7 L4 g1] Which is 6x + 8 written as a product using the GCF?
+   ANS: 2(3x + 4)   (opts: 2(4x + 4) ; 2(4x + 3) ; 2(3x + 4) ; 2(3x + 8))
+   EX: The greatest common factor of 6 and 8 is 2: 2·3x + 2·4 = 2(3x + 4).
+[m6u7 L4 g2] Combine like terms: 3x + 5 + 5x 
+   ANS: 8x + 5   (opts: 8x + 5 ; 8x + 5x ; 15x + 5 ; 13x)
+   EX: 3x and 5x are like terms: 3x + 5x = 8x. The 5 stays.
+[m6u7 L4 g3] A rectangle is 3 units wide and (x + 8) units long. Which expression is its area?
+   ANS: 3x + 24   (opts: 3x + 8 ; 6x + 16 ; x + 24 ; 3x + 24)
+   EX: Area = width × length = 3(x + 8) = 3x + 24.
+[m6u7 L4 g4] Which expression is equivalent to x + x + x + x ?
+   ANS: 4x   (opts: 4 + x ; x⁴ ; x + 4 ; 4x)
+   EX: Adding four x’s is 4 groups of x, which is 4x.
+[m6u7 L4 g5] Evaluate 5(x + 2) when x = 2 .
+   ANS: 20 (20)
+   EX: 5(2 + 2) = 5 · 4 = 20.
+[m6u7 L4 g6] Use the distributive property to compute 8 × 103 in your head.
+   ANS: 824 (824)
+   EX: 8 × 103 = 8(100 + 3) = 800 + 24 = 824.
+[m6u7 L4 g7] A rectangle 3 units tall is split into two parts, 5 wide and x wide. Which shows its total area two ways?
+   ANS: 3(5 + x) = 15 + 3x   (opts: 3(5x) = 15x ; 3(5 + x) = 15 + x ; 3 + 5 + x ; 3(5 + x) = 15 + 3x)
+   EX: Whole: height × total width = 3(5 + x). Parts: 3·5 + 3·x = 15 + 3x.
+[m6u7 L5 g0] Evaluate 8^2.
+   ANS: 64 (64)
+   EX: 8^2 = 8 · 8 = 64.
+[m6u7 L5 g1] Evaluate: 8 + 2 · 4^2
+   ANS: 40 (40)
+   EX: Exponent first: 4^2 = 16. Then multiply: 2 · 16 = 32. Then add: 8 + 32 = 40.
+[m6u7 L5 g2] What is the value of 3x² when x = 3 ?
+   ANS: 27   (opts: 12 ; 18 ; 81 ; 27)
+   EX: Square x first: 3² = 9. Then 3 · 9 = 27. (Only x is squared.)
+[m6u7 L5 g3] Evaluate: (2 + 3)^2 − 4 · 2
+   ANS: 17 (17)
+   EX: Parentheses: 5. Exponent: 25. Multiply: 8. Subtract: 25 − 8 = 17.
+[m6u7 L5 g4] Which shows 4 · 4 · 4 · 4 · 4 · 4 with an exponent?
+   ANS: 4^6   (opts: 4^7 ; 4 · 6 ; 6^4 ; 4^6)
+   EX: There are 6 factors of 4, so it is 4^6.
+[m6u7 L5 g5] Evaluate ((3/4))^2. Type a fraction like 4/9.
+   ANS: 9/16 (0.5625)
+   EX: Multiply (3/4) by itself 2 times: (9/16).
+[m6u7 L5 g6] Which is greater: 2^6 or 6^2?
+   ANS: 2^6   (opts: 2^6 ; 6^2 ; They are equal)
+   EX: 2^6 = 64 and 6^2 = 36.
+[m6u7 L5 g7] Evaluate: 34 ÷ 2 − 1^3
+   ANS: 16 (16)
+   EX: Divide: 34 ÷ 2 = 17. Exponent: 1^3 = 1. Then 17 − 1 = 16.
+[m6u7 L5 g8] Which value of x makes 10^x = 1000 true?
+   ANS: 3   (opts: 4 ; 5 ; 2 ; 3)
+   EX: 10^3 = 1000. ✓
+[m6u7 L5 g9] Which value of x makes x² = 49 true (x is positive)?
+   ANS: 7   (opts: 24.5 ; 6 ; 8 ; 7)
+   EX: 7² = 7 · 7 = 49. ✓
+[m6u7 L5 g10] Which is equal to 2⁶?
+   ANS: 4³   (opts: 12 ; 6² ; 2 · 6 ; 4³)
+   EX: 2⁶ = 64 and 4³ = 64. 6² = 36.
+[m6u7 L6 g0] A game costs $6 to enter plus $3 per round. Total cost is c = 3r + 6 . What is the cost for 12 rounds?
+   ANS: 42 (42)
+   EX: c = 3·12 + 6 = 36 + 6 = 42.
+[m6u7 L6 g1] Which equation matches the table? | x 1 2 3 4 | y 4 8 12 16 
+   ANS: y = 4x   (opts: y = 4x ; y = 4x + 1 ; y = x + 4)
+   EX: y goes up by 4 each time x goes up by 1, and when x = 1, y = 4. So y = 4x.
+[m6u7 L6 g2] The cost of gas depends on the number of gallons bought. Which is the dependent variable?
+   ANS: Cost of gas   (opts: Cost of gas ; Number of gallons ; Price per gallon ; The gas station)
+   EX: The cost depends on how many gallons, so cost is the dependent variable.
+[m6u7 L6 g3] The points show a pattern. Which equation fits?
+   ANS: y = 2x   (opts: y = 3x ; y = 2x ; y = 2x + 1 ; y = x + 2)
+   EX: Each point has y equal to 2 times x, like (1, 2) and (4, 8). So y = 2x.
+[m6u7 L6 g4] A car travels at a steady 15 miles per hour. Using d = 15t , how many hours t to go 150 miles?
+   ANS: 10 (10)
+   EX: 150 = 15t, so t = 150 ÷ 15 = 10.
+[m6u7 L6 g5] Find the missing value. | x 0 1 2 3 | y 1 5 ? 13 
+   ANS: 9 (9)
+   EX: y increases by 4 each step: 5 + 4 = 9.
+[m6u8 L1 g0] The table is proportional. What is the constant of proportionality k (y per x)? | x 4 5 8 | y 8 10 16 
+   ANS: 2 (2)
+   EX: k = y ÷ x = 8 ÷ 4 = 2. Check another row: 10 ÷ 5 = 2.
+[m6u8 L1 g1] This table is proportional. Find the missing value. | x 2 3 5 7 | y ? 6 10 14 
+   ANS: 4 (4)
+   EX: k = 6 ÷ 3 = 2. Missing y = 2 · 2 = 4.
+[m6u8 L1 g2] Is this relationship proportional? | x 1 2 3 4 | y 6 12 18 24 
+   ANS: Yes   (opts: Yes ; No)
+   EX: Check y ÷ x for every row: 6÷1 = 6, 12÷2 = 6, 18÷3 = 6, 24÷4 = 6. All equal, so yes.
+[m6u8 L1 g3] Is this relationship proportional? | x 1 2 3 4 | y 8 14 20 26 
+   ANS: No   (opts: Yes ; No)
+   EX: 8 ÷ 1 = 8 but 14 ÷ 2 = 7. The ratio changes, so it is not proportional.
+[m6u8 L1 g4] Ava earns the same amount each hour. She earns $12 for 3 hours. How much does she earn in 9 hours?
+   ANS: 36 (36)
+   EX: k = 12 ÷ 3 = $4 per hour. 9 hours: 4 · 9 = $36.
+[m6u8 L1 g5] In a proportional table, k = 2. What x goes with y = 8?
+   ANS: 4 (4)
+   EX: x = y ÷ k = 8 ÷ 2 = 4.
+[m6u8 L2 g0] Using y = 1.5x , find y when x = 5 .
+   ANS: 7.5 (7.5)
+   EX: y = 1.5 · 5 = 7.5.
+[m6u8 L2 g1] Using y = 2x , find x when y = 6 .
+   ANS: 3 (3)
+   EX: 6 = 2x, so x = 6 ÷ 2 = 3.
+[m6u8 L2 g2] Which equation represents a proportional relationship?
+   ANS: y = 7x   (opts: y = x + 7 ; y = 7x + 1 ; y = 7x ; y = x²)
+   EX: Proportional equations have the form y = kx with nothing added.
+[m6u8 L2 g3] Tickets cost $4 each. Which equation gives the cost c for t tickets?
+   ANS: c = 4t   (opts: t = 4c ; c = 4t ; c = t + 4 ; c = 4 ÷ t)
+   EX: Cost = price × tickets: c = 4t.
+[m6u8 L2 g4] If y = 8x , which equation gives x in terms of y?
+   ANS: x = (1/8)y   (opts: x = 8y ; x = y − 8 ; x = (1/8)y ; x = y + 8)
+   EX: Divide both sides by 8: x = y ÷ 8 = (1/8)y.
+[m6u8 L2 g5] A printer prints 20 pages per minute: p = 20m . How many pages in 7 minutes?
+   ANS: 140 (140)
+   EX: p = 20 · 7 = 140.
+[m6u8 L3 g0] What is the constant of proportionality for this line?
+   ANS: 3 (3)
+   EX: The line passes through (1, 3). k = 3 ÷ 1 = 3.
+[m6u8 L3 g1] The line shows a proportional relationship. What is k? (A decimal is fine.)
+   ANS: 0.5 (0.5)
+   EX: The line passes through (2, 1). k = 1 ÷ 2 = 0.5.
+[m6u8 L3 g2] Which graph shows a proportional relationship?
+   ANS: A straight line through (0, 0)   (opts: A straight line through (0, 3) ; A curved line through (0, 0) ; A straight line through (0, 0) ; A line that goes up then down)
+   EX: Proportional graphs are straight lines that go through the origin.
+[m6u8 L3 g3] Is the relationship shown proportional?
+   ANS: No   (opts: Yes ; No)
+   EX: The line is straight but crosses the y-axis at 4, not at 0. It does not pass through the origin, so it is not proportional.
+[m6u8 L3 g4] A line through the origin passes through (5, 30). What is y when x = 1?
+   ANS: 6 (6)
+   EX: k = 30 ÷ 5 = 6, so at x = 1, y = 6.
+[m6u8 L4 g0] 5 pounds of cherries cost $6. What is the price per pound?
+   ANS: $1.20 (1.2)
+   EX: $6 ÷ 5 lb = $1.20 per pound.
+[m6u8 L4 g1] A recipe uses 8 cups of sugar for every 5 cups of flour. How many cups of sugar per 1 cup of flour?
+   ANS: 1.6 (1.6)
+   EX: 8 ÷ 5 = 1.6 cups of sugar per cup of flour.
+[m6u8 L4 g2] A tank fills at a constant rate. It has 3 gallons after 2 minutes. How many minutes to reach 13.5 gallons?
+   ANS: 9 (9)
+   EX: k = 3 ÷ 2 = 1.5 gal/min. 13.5 ÷ 1.5 = 9 minutes.
+[m6u8 L4 g3] Which is the better deal for juice boxes?
+   ANS: 5 for $20   (opts: 5 for $20 ; 6 for $27.00 ; They cost the same)
+   EX: Unit prices: $20 ÷ 5 = $4.00 each; $27.00 ÷ 6 = $4.50 each. Lower is better.
+[m6u8 L4 g4] A cyclist rides 30 miles in 2 hours at a steady speed. How far in 7 hours?
+   ANS: 105 (105)
+   EX: k = 30 ÷ 2 = 15 mph. 15 · 7 = 105 miles.
+[m6u8 L4 g5] 8 pounds of rice cost $20. How many pounds can you buy per dollar? (Fraction or decimal.)
+   ANS: 2/5 (0.4)
+   EX: 8 ÷ 20 = (2/5) pound per dollar.
+[m6u8 L4 g6] 1 inch = 2.54 centimeters. The number of centimeters is proportional to inches. How many centimeters is 12 inches?
+   ANS: 30.48 (30.48)
+   EX: c = 2.54i, so c = 2.54 × 12 = 30.48 cm.
+[m6u8 L4 g7] A runner goes 20 miles in 4 hours at a constant speed. How many hours does each mile take? (Fraction or decimal.)
+   ANS: 1/5 (0.2)
+   EX: Hours per mile = 4 ÷ 20 = (1/5). (That’s the other constant of proportionality: time = (1/5) × distance.)
+[m6u8 L4 g8] A recipe uses 6 cups of flour for every 1 tablespoon of honey. Which equation gives flour f for h tablespoons of honey?
+   ANS: f = 6h   (opts: h = 6f ; f = h + 6 ; f = (1/6)h ; f = 6h)
+   EX: Flour is 6 times honey: f = 6h.
+[m6u9 L1 g0] Someone walks (1/3) mile in (1/6) hour. What is their speed in miles per hour? (Fraction or decimal.)
+   ANS: 2 (2)
+   EX: (1/3) ÷ (1/6) = (1/3) · 6 = 2 mph.
+[m6u9 L1 g1] A painter covers (5/8) of a wall in (1/4) hour. What fraction of the wall per hour? (Fraction or decimal.)
+   ANS: 5/2 (2.5)
+   EX: (5/8) ÷ (1/4) = (5/8) · 4 = (5/2).
+[m6u9 L1 g2] (1/2) cup of oats makes 4 muffins. How many cups for 16 muffins? (Fraction or decimal.)
+   ANS: 2 (2)
+   EX: Oats per muffin: (1/2) ÷ 4 = (1/8) cup. Times 16: 2 cups.
+[m6u9 L1 g3] Evaluate (5/8) ÷ (3/8).
+   ANS: 5/3 (1.666666667)
+   EX: (5/8) · (8/3) = (5/3).
+[m6u9 L1 g4] A car uses (1/4) gallon to drive 15 miles. How many miles per gallon?
+   ANS: 60 (60)
+   EX: 15 ÷ (1/4) = 15 · 4 = 60 miles per gallon.
+[m6u9 L1 g5] Eli reads (3/5) of a book in 4 hours. What fraction of the book per hour?
+   ANS: 3/20 (0.15)
+   EX: (3/5) ÷ 4 = (3/20).
+[m6u9 L2 g0] A price of $120 increases by 30%. What is the new price?
+   ANS: 156 (156)
+   EX: New = 120 × 1.3 = $156.
+[m6u9 L2 g1] A population of 60 decreases by 20%. What is the new population?
+   ANS: 48 (48)
+   EX: New = 60 × 0.8 = 48.
+[m6u9 L2 g2] A value goes from 25 to 31.25. What is the percent increase?
+   ANS: 25 (25)
+   EX: Change = 6.25. 6.25 ÷ 25 = 0.25 = 25%.
+[m6u9 L2 g3] A value drops from 20 to 18. What is the percent decrease?
+   ANS: 10 (10)
+   EX: Change = 2. 2 ÷ 20 = 0.1 = 10%.
+[m6u9 L2 g4] Which expression shows a 30% increase of x?
+   ANS: 1.30x   (opts: 0.30x ; 1.30x ; 0.70x ; x + 30)
+   EX: Increase by 30%: 100% + 30% = 130% = 1.30x.
+[m6u9 L2 g5] Which expression is equivalent to x − 0.1x ?
+   ANS: 0.9x   (opts: 1.1x ; 0.9x ; 0.1x ; x − 10)
+   EX: x − 0.1x = (1 − 0.1)x = 0.9x. Taking away 10% leaves 90%.
+[m6u9 L2 g6] The top tape is the original amount, split into 4 equal parts. The bottom tape is the new amount. What is the percent decrease?
+   ANS: 25 (25)
+   EX: Each part is (1/4) = 25% of the original. The new amount has one fewer part, so it’s a 25% decrease.
+[m6u9 L3 g0] A $30 item has 6% sales tax. What is the total cost?
+   ANS: $31.80 (31.8)
+   EX: Tax = 0.06 × 30 = $1.80. Total = $31.80.
+[m6u9 L3 g1] A $30 game is 20% off. What is the sale price?
+   ANS: $24.00 (24)
+   EX: Pay 80%: 0.8 × 30 = $24.00.
+[m6u9 L3 g2] A meal costs $50. You leave a 20% tip. How much is the tip?
+   ANS: $10.00 (10)
+   EX: 0.2 × 50 = $10.00.
+[m6u9 L3 g3] A store buys a lamp for $50 and marks it up 40%. What is the selling price?
+   ANS: $70.00 (70)
+   EX: Markup = 0.4 × 50 = $20.00. Price = $70.00.
+[m6u9 L3 g4] A salesperson earns a 4% commission. She sells $2500 of products. How much commission does she earn?
+   ANS: $100.00 (100)
+   EX: 0.04 × 2500 = $100.00.
+[m6u9 L3 g5] The tax on a $40 purchase is $2.80. What is the tax rate?
+   ANS: 7 (7)
+   EX: 2.8 ÷ 40 = 0.07 = 7%.
+[m6u9 L3 g6] A $80 pair of shoes is 20% off, then 5% tax is added to the sale price. What is the total?
+   ANS: $67.20 (67.2)
+   EX: Sale price: 0.8 × 80 = $64.00. With tax: 1.05 × 64 = $67.20.
+[m6u9 L3 g7] A $60 jacket is marked down 15%. What is the new price?
+   ANS: $51.00 (51)
+   EX: Pay 85%: 0.85 × 60 = $51.00.
+[m6u9 L4 g0] Max estimated 30, but the actual value was 40. What is the percent error?
+   ANS: 25 (25)
+   EX: |30 − 40| = 10. 10 ÷ 40 = 0.25 = 25%.
+[m6u9 L4 g1] $1200 is saved at 3% simple interest per year for 2 years. How much interest is earned?
+   ANS: $72.00 (72)
+   EX: I = 1200 × 0.03 × 2 = $72.00.
+[m6u9 L4 g2] $500 is invested at 3% simple interest for 4 years. What is the total balance at the end?
+   ANS: $560.00 (560)
+   EX: I = 500 × 0.03 × 4 = $60. Balance = $560.00.
+[m6u9 L4 g3] An account earned $40 of simple interest on $1000 over 2 years. What was the yearly rate?
+   ANS: 2 (2)
+   EX: r = I ÷ (P · t) = 40 ÷ (1000 × 2) = 0.02 = 2%.
+[m6u9 L4 g4] In I = P·r·t, what does P stand for?
+   ANS: The starting amount (principal)   (opts: The starting amount (principal) ; The percent ; The profit ; The price per year)
+   EX: P is the principal: the money you start with.
+[m6u10 L1 g0] What is |−35|?
+   ANS: 35 (35)
+   EX: Absolute value is distance from 0: |−35| = 35.
+[m6u10 L1 g1] What is the opposite of −13?
+   ANS: 13 (13)
+   EX: The opposite is the same distance from 0 on the other side: 13.
+[m6u10 L1 g2] What number is marked by the point?
+   ANS: −4 (-4)
+   EX: Count from 0. The point is at −4.
+[m6u10 L1 g3] What number is marked by the point? (Decimal is fine.)
+   ANS: −0.5 (-0.5)
+   EX: The point is halfway between −1 and 0: −0.5.
+[m6u10 L1 g4] Which has the greatest absolute value?
+   ANS: −15   (opts: 14 ; 12 ; −9 ; −15)
+   EX: |−15| = 15 is the farthest from 0.
+[m6u10 L1 g5] Which two numbers have an absolute value of 5?
+   ANS: 5 and −5   (opts: 5 and 0 ; 5 and −5 ; 5 only ; −5 only)
+   EX: Both 5 and −5 are 5 units from 0.
+[m6u10 L2 g0] Which statement is true?
+   ANS: −1 > −11   (opts: −1 > −11 ; −1 < −11 ; −1 = −11)
+   EX: −1 is farther right on the number line, so it is greater.
+[m6u10 L2 g1] Which inequality matches the graph?
+   ANS: x > −1   (opts: x < −1 ; x ≥ −1 ; x > −1 ; x ≤ −1)
+   EX: The circle at −1 is open (not included), and the shading goes right (greater): x > −1.
+[m6u10 L2 g2] Which value is a solution to x > 1 ?
+   ANS: 2   (opts: −1 ; 0 ; 1 ; 2)
+   EX: A solution must be greater than 1. 2 works; 1 itself does not (> not ≥).
+[m6u10 L2 g3] Order from least to greatest: 4, 0, −7, −4
+   ANS: −7, −4, 0, 4   (opts: −7, −4, 0, 4 ; 4, 0, −4, −7 ; −4, −7, 0, 4 ; −7, 0, −4, 4)
+   EX: Least means farthest left: −7 < −4 < 0 < 4.
+[m6u10 L2 g4] Which is greater: −0.5 or −0.25?
+   ANS: −0.25   (opts: −0.25 ; −0.5 ; They are equal)
+   EX: −0.25 is closer to 0, so it is farther right and greater.
+[m6u10 L2 g5] Which is true?
+   ANS: −4 > −7   (opts: |−4| > |−7| ; −4 > −7 ; −4 < −7)
+   EX: On the number line, −4 is to the right of −7.
+[m6u10 L3 g0] In which quadrant is the point (6, 2)?
+   ANS: Quadrant I   (opts: Quadrant I ; Quadrant IV ; Quadrant III ; Quadrant II)
+   EX: x is positive and y is positive, which is Quadrant I.
+[m6u10 L3 g1] What are the coordinates of point A?
+   ANS: (6, −6)   (opts: (6, 6) ; (−6, 6) ; (−6, −6) ; (6, −6))
+   EX: Go 6 right, then 6 down: (6, −6).
+[m6u10 L3 g2] Reflect (2, 8) across the y-axis. Where does it land?
+   ANS: (−2, 8)   (opts: (−2, −8) ; (−2, 8) ; (2, 8) ; (8, 2))
+   EX: Across the y-axis, x changes sign: (−2, 8).
+[m6u10 L3 g3] What is the distance between (−6, 1) and (7, 1)?
+   ANS: 13 (13)
+   EX: Same y-value. Distance = 7 − (−6) = 13.
+[m6u10 L3 g4] What is the distance between (−4, 2) and (−4, −4)?
+   ANS: 6 (6)
+   EX: Same x-value. Distance = 2 − (−4) = 6.
+[m6u10 L3 g5] A rectangle has vertices (−1, −3), (5, −3), (5, −1), (−1, −1). What is its area?
+   ANS: 12 (12)
+   EX: Width = 5 − (−1) = 6. Height = −1 − (−3) = 2. Area = 12.
+[m6u10 L4 g0] It was 2°F. The temperature rose 13 degrees. What is the temperature now?
+   ANS: 15 (15)
+   EX: 2 + 13 = 15°F.
+[m6u10 L4 g1] A diver is at −11 m (below sea level). She rises 20 m. What is her new elevation?
+   ANS: 9 (9)
+   EX: −11 + 20 = 9 m.
+[m6u10 L4 g2] Lin owes $37, so her balance is −$37. She then earns $16. What is her balance now? (Negative if she still owes.)
+   ANS: −21 (-21)
+   EX: −37 + 16 = −21.
+[m6u10 L4 g3] The temperature went from −7° to 2°. By how many degrees did it change?
+   ANS: 9 (9)
+   EX: end − start = 2 − (−7) = 9 degrees.
+[m6u10 L4 g4] The arrow starts at −2 and ends at −8. Which expression does it show?
+   ANS: −2 + (−6)   (opts: −2 + (−6) ; −2 + 6 ; −8 + (−6) ; −6 − (−2))
+   EX: Start at −2, move 6 left (add −6).
+[m6u10 L4 g5] A balance of −$15 means…
+   ANS: You owe $15   (opts: You have $15 ; You have $0 ; You earned $15 ; You owe $15)
+   EX: Negative money represents debt.
+[m6u11 L1 g0] Compute: 3 + 7
+   ANS: 10 (10)
+   EX: Same signs: add and keep the sign. Answer: 10.
+[m6u11 L1 g1] Compute: 7 − (−8)
+   ANS: 15 (15)
+   EX: Add the opposite: 7 + 8 = 15.
+[m6u11 L1 g2] Compute: −5.6 + 8.2
+   ANS: 2.6 (2.6)
+   EX: −5.6 + 8.2 = 2.6.
+[m6u11 L1 g3] The temperature went from −12°F to 5°F. How many degrees did it rise?
+   ANS: 17 (17)
+   EX: 5 − (−12) = 5 + 12 = 17 degrees.
+[m6u11 L1 g4] A bird is 172 m above sea level. A fish is 15 m below sea level. How far apart are they vertically?
+   ANS: 187 (187)
+   EX: 172 − (−15) = 187 m.
+[m6u11 L1 g5] Compute: −(1/2) − (1/3). (Type a fraction.)
+   ANS: −5/6 (-0.833333333)
+   EX: Common denominator 6: −(3/6) − (2/6) = −(5/6).
+[m6u11 L1 g6] −8 + 3 is…
+   ANS: −5   (opts: 5 ; −11 ; 11 ; −5)
+   EX: Different signs: 8 − 3 = 5, keep the sign of −8.
+[m6u11 L2 g0] Compute: (−5)(−2)
+   ANS: 10 (10)
+   EX: Same signs → positive. 5 × 2 = 10, so 10.
+[m6u11 L2 g1] Compute: 108 ÷ (−9)
+   ANS: −12 (-12)
+   EX: Different signs → negative: −12.
+[m6u11 L2 g2] Compute: (−4)(−1)(−1)
+   ANS: −4 (-4)
+   EX: 3 negative factors → negative. 4 → −4.
+[m6u11 L2 g3] Compute: −(5/4) · −(2/3). (Type a fraction.)
+   ANS: 5/6 (0.833333333)
+   EX: Multiply tops and bottoms: (10/12) = (5/6).
+[m6u11 L2 g4] The temperature drops 4 degrees each hour for 5 hours. What is the total change? (Use a negative for a drop.)
+   ANS: −20 (-20)
+   EX: Change = 5 × (−4) = −20 degrees.
+[m6u11 L2 g5] If a 0, then a ÷ b is…
+   ANS: negative   (opts: negative ; positive ; zero ; undefined)
+   EX: Different signs give a negative quotient.
+[m6u11 L2 g6] Compute: −35 ÷ (−7) × (−1)
+   ANS: −5 (-5)
+   EX: −35 ÷ (−7) = 5. Then 5 × (−1) = −5.
+[m6u11 L3 g0] A car starts at 0 and moves at a velocity of 9 meters per second. Where is it after 4 seconds? (Use a negative for left of 0.)
+   ANS: 36 (36)
+   EX: position = 9 × 4 = 36.
+[m6u11 L3 g1] A bike passes 0 right now moving −6 m/s. Where was it 6 seconds ago? (Use time −6.)
+   ANS: 36 (36)
+   EX: −6 × (−6) = 36.
+[m6u11 L3 g2] Water drains from a tank, so the water level drops 6 inches per hour. What is the change in water level after 5 hours? (Negative for a drop.)
+   ANS: −30 (-30)
+   EX: Rate = −6 in/hr. Change = −6 × 5 = −30 inches.
+[m6u11 L3 g3] The temperature changed by −32 °F over 4 hours at a steady rate. What was the rate per hour?
+   ANS: −8 (-8)
+   EX: −32 ÷ 4 = −8 °F per hour.
+[m6u11 L3 g4] A diver descends 6 feet per second for 3 seconds. Which expression gives her change in depth?
+   ANS: (−6) · 3   (opts: 6 ÷ (−3) ; 6 · 3 ; (−6) + 3 ; (−6) · 3)
+   EX: Down is negative: rate −6 ft/s times 3 s = −18 ft.
+[m6u11 L3 g5] Moving left (negative velocity) for a negative time (in the past) gives a position that is…
+   ANS: positive (to the right of 0)   (opts: zero ; positive (to the right of 0) ; impossible to know ; negative)
+   EX: Negative × negative = positive: it was to the right before it passed 0.
+[m6u11 L4 g0] Write (1/4) as a decimal.
+   ANS: 0.25 (0.25)
+   EX: 1 ÷ 4 = 0.25.
+[m6u11 L4 g1] What is −(−2)³?
+   ANS: 8   (opts: 8 ; −6 ; −8 ; 6)
+   EX: (−2)³ = −8, and the opposite of −8 is 8.
+[m6u11 L4 g2] Evaluate: 9 + 4(5)
+   ANS: 29 (29)
+   EX: Multiply first: 4 × (5) = 20. Then 9 + (20) = 29.
+[m6u11 L4 g3] Evaluate 3x² − 2x when x = 2 .
+   ANS: 8 (8)
+   EX: 3(2)² − 2(2) = 12 − 4 = 8.
+[m6u11 L4 g4] Evaluate: (12 − 3) ÷ 3
+   ANS: 3 (3)
+   EX: Inside: 12 − (3) = 9. Divide by 3: 3.
+[m6u11 L4 g5] Compute: −6.5 × (−5)
+   ANS: 32.5 (32.5)
+   EX: −6.5 × (−5) = 32.5.
+[m6u11 L5 g0] Solve: x − 7 = −12 
+   ANS: −5 (-5)
+   EX: Add 7 on both sides: x = −5.
+[m6u11 L5 g1] Solve: 8x = −16 
+   ANS: −2 (-2)
+   EX: Divide both sides by 8: x = −16 ÷ (8) = −2.
+[m6u11 L5 g2] A diver descends at a steady rate. Over 4 minutes, her depth changes by −6 m. What is the change per minute?
+   ANS: −1.5 (-1.5)
+   EX: 4r = −6, so r = −6 ÷ 4 = −1.5 m per minute.
+[m6u11 L5 g3] Find the mean of: 7, 5, 2, −2
+   ANS: 3 (3)
+   EX: Sum = 12. Mean = 12 ÷ 4 = 3.
+[m6u11 L5 g4] Solve: −(1/4)x = 3
+   ANS: −12 (-12)
+   EX: Multiply both sides by −4: x = 3 · −4 = −12.
+[m6u11 L5 g5] Mia's account has $138. She withdraws $42, then deposits $49, then withdraws $178. What is her balance? (Negative if overdrawn.)
+   ANS: −33 (-33)
+   EX: 138 − 42 + 49 − 178 = −33.
+[m6u12 L1 g0] A dot plot has most dots on the left and a long tail to the right. Its shape is…
+   ANS: skewed right   (opts: skewed left ; skewed right ; symmetric ; uniform)
+   EX: The tail points right, so it is skewed right.
+[m6u12 L1 g1] How many values are in the 0–9 interval?
+   ANS: 3 (3)
+   EX: The bar over 0–9 reaches 3.
+[m6u12 L1 g2] How many values does the histogram show in total?
+   ANS: 26 (26)
+   EX: Add the bar heights: 5 + 7 + 8 + 6 = 26.
+[m6u12 L1 g3] What is the mode (most common value) of the data in the dot plot?
+   ANS: 1 (1)
+   EX: The tallest stack is at 1.
+[m6u12 L1 g4] How many values in the dot plot are greater than 6?
+   ANS: 1 (1)
+   EX: Count the dots to the right of 6 (not at 6): 1.
+[m6u12 L2 g0] Find the mean: 11, 9, 16, 12
+   ANS: 12 (12)
+   EX: Sum = 48. 48 ÷ 4 = 12.
+[m6u12 L2 g1] The data 13, 11, 8, 4 has a mean of 9. What is the MAD?
+   ANS: 3 (3)
+   EX: Distances from 9: 4, 2, 1, 5. Sum = 12. ÷ 4 = 3.
+[m6u12 L2 g2] Lee's first four quiz scores are 82, 82, 74, 73. What must the fifth score be for a mean of 77?
+   ANS: 74 (74)
+   EX: Needed total = 77 × 5 = 385. Current sum = 311. Fifth = 74.
+[m6u12 L2 g3] If every value in a data set is the same, the MAD is…
+   ANS: 0   (opts: 0 ; 1 ; the mean ; undefined)
+   EX: Every value is at the mean, so every distance is 0.
+[m6u12 L2 g4] What is the MAD of 6, 8, 10, 12, 14? (Mean is 10.)
+   ANS: 2.4 (2.4)
+   EX: Distances: 4, 2, 0, 2, 4. Sum 12. 12 ÷ 5 = 2.4.
+[m6u12 L3 g0] Find the median: 21, 21, 36, 2, 9, 38, 6
+   ANS: 21 (21)
+   EX: In order: 2, 6, 9, 21, 21, 36, 38. The middle value is 21.
+[m6u12 L3 g1] Find the median: 22, 12, 5, 21, 9, 30, 30, 6
+   ANS: 16.5 (16.5)
+   EX: In order: 5, 6, 9, 12, 21, 22, 30, 30. Middle two: 12 and 21. Average = 16.5.
+[m6u12 L3 g2] Find the IQR of: 2, 4, 7, 11, 12, 13, 14, 16
+   ANS: 8 (8)
+   EX: Lower half 2, 4, 7, 11 → Q1 = 5.5. Upper half 12, 13, 14, 16 → Q3 = 13.5. IQR = 8.
+[m6u12 L3 g3] Use the box plot. What is the IQR?
+   ANS: 4 (4)
+   EX: Five-number summary: min 2, Q1 5, median 6, Q3 9, max 13. The IQR is 4.
+[m6u12 L3 g4] Adding one very large value to a data set changes which the LEAST?
+   ANS: The median   (opts: The mean ; The range ; The maximum ; The median)
+   EX: The median depends on the middle position, so one extreme value barely moves it.
+[m6u12 L4 g0] A data set has a big outlier. Which measure of center is best?
+   ANS: Median   (opts: Mean ; Range ; MAD ; Median)
+   EX: The median is resistant to outliers.
+[m6u12 L4 g1] Data: 12, 16, 13, 10, 72. Which is true?
+   ANS: The mean (24.6) is greater than the median (13)   (opts: The mean and median are equal ; The mean (24.6) is greater than the median (13) ; The median (13) is greater than the mean (24.6) ; The outlier lowers the mean)
+   EX: Mean = 123 ÷ 5 = 24.6. Median = 13. The outlier 72 pulls the mean up.
+[m6u12 L4 g2] The data 15, 17, 18, 19, 21 has mean 18. If 65 is added, what is the new mean? (Round to the nearest tenth.)
+   ANS: 25.8 (25.8)
+   EX: New sum = 90 + 65 = 155. ÷ 6 = 25.8.
+[m6u12 L4 g3] Class A: mean 78, MAD 2. Class B: mean 86, MAD 10. Which is true?
+   ANS: Class B scored higher on average, but Class A was more consistent   (opts: Class B was more consistent ; Class A scored higher and was more consistent ; Both classes were equally consistent ; Class B scored higher on average, but Class A was more consistent)
+   EX: Higher mean → B scored higher on average. Smaller MAD → A’s scores were closer together.
+[m7u1 L1 g0] A circle has a diameter of 26 cm. Find its circumference. Use 3.14 for π and round to the nearest tenth.
+   ANS: 81.6 (81.6)
+   EX: C = πd ≈ 3.14 × 26 = 81.64 ≈ 81.6 cm.
+[m7u1 L1 g1] A circle has a radius of 6 m. Find its circumference. Use 3.14 for π and round to the nearest tenth.
+   ANS: 37.7 (37.7)
+   EX: C = 2πr ≈ 2 × 3.14 × 6 = 37.7 m.
+[m7u1 L1 g2] A circle's circumference is 34.54 in. What is its diameter? (π ≈ 3.14)
+   ANS: 11 (11)
+   EX: d = C ÷ π = 34.54 ÷ 3.14 = 11 in.
+[m7u1 L1 g3] What is the exact circumference of a circle with radius 7?
+   ANS: 14π   (opts: 7π ; 28π ; 49π ; 14π)
+   EX: C = 2πr = 2 · π · 7 = 14π.
+[m7u1 L1 g4] For any circle, circumference ÷ diameter equals…
+   ANS: π   (opts: the area ; 2 ; the radius ; π)
+   EX: That constant ratio is the definition of π.
+[m7u1 L1 g5] A bike wheel has a diameter of 26 in. About how far does the bike travel in 10 full turns? Use 3.14; round to the nearest inch.
+   ANS: 816 (816)
+   EX: One turn = C = 3.14 × 26 = 81.64 in. 10 turns ≈ 816 in.
+[m7u1 L1 g6] Use (22/7) for π. What is the circumference of a circle with diameter 28?
+   ANS: 88 (88)
+   EX: C = πd ≈ (22/7) × 28 = 88.
+[m7u1 L1 g7] Which is a good approximation of π when the diameter is a multiple of 7?
+   ANS: 22/7   (opts: 3 ; 7/22 ; 4 ; 22/7)
+   EX: 22/7 ≈ 3.14 and cancels nicely with multiples of 7.
+[m7u1 L2 g0] Find the area of a circle with radius 9 cm. Use 3.14 for π; round to the nearest tenth.
+   ANS: 254.3 (254.3)
+   EX: A = πr² ≈ 3.14 × 9² = 3.14 × 81 = 254.34 cm².
+[m7u1 L2 g1] Find the area of a circle with diameter 4 ft. Use 3.14 for π; round to the nearest tenth.
+   ANS: 12.6 (12.6)
+   EX: r = 2. A = 3.14 × 2² = 3.14 × 4 = 12.56 ft².
+[m7u1 L2 g2] What is the exact area of a circle with radius 7?
+   ANS: 49π   (opts: 49π ; 7π ; 14π ; 98π)
+   EX: A = πr² = π · 7² = 49π.
+[m7u1 L2 g3] A circle's area is 9π square units. What is its radius?
+   ANS: 3 (3)
+   EX: πr² = 9π, so r² = 9 and r = 3.
+[m7u1 L2 g4] Area is measured in…
+   ANS: square units   (opts: square units ; cubic units ; degrees ; units)
+   EX: Area covers a flat region, so it uses square units.
+[m7u1 L2 g5] A circular garden has radius 7 m. What is the area of half the garden? Use 3.14; round to the nearest tenth.
+   ANS: 76.9 (76.9)
+   EX: Full area = 3.14 × 49 = 153.86. Half = 76.9 m².
+[m7u1 L3 g0] A semicircle has diameter 12 cm. Find its perimeter (curved edge + straight edge). Use 3.14; round to the nearest tenth.
+   ANS: 30.8 (30.8)
+   EX: Curved: (1/2) × 3.14 × 12 = 18.84. Plus diameter 12: 30.8 cm.
+[m7u1 L3 g1] A ring has outer radius 10 and inner radius 8. What is its exact area?
+   ANS: 36π   (opts: 4π ; 164π ; 36π)
+   EX: Big circle 100π minus hole 64π = 36π.
+[m7u1 L3 g2] Find the area of a quarter circle with radius 5. Use 3.14; round to the nearest tenth.
+   ANS: 19.6 (19.6)
+   EX: (1/4) × 3.14 × 25 = 19.6.
+[m7u1 L3 g3] A square has side 12. A semicircle sits on one side, with that side as its diameter. Find the total area. Use 3.14; round to the nearest tenth.
+   ANS: 200.5 (200.5)
+   EX: Square: 144. Semicircle: (1/2) × 3.14 × 6² = 56.52. Total ≈ 200.5.
+[m7u1 L3 g4] The largest possible circle is cut from a square with side 8 in. How much area is left over? Use 3.14; round to the nearest tenth.
+   ANS: 13.8 (13.8)
+   EX: Square: 64. Circle (r = 4): 3.14 × 16 = 50.24. Left over ≈ 13.8 in².
+[m7u1 L3 g5] Which measurement tells how much fence goes around a circular pool?
+   ANS: Circumference   (opts: Radius ; Area ; Circumference ; Diameter)
+   EX: Fencing goes around the edge: circumference.
+[m7u2 L1 g0] Which equation matches the tape diagram?
+   ANS: 2x + 9 = 23   (opts: 9x + 2 = 23 ; x + 18 = 23 ; 2(x + 9) = 23 ; 2x + 9 = 23)
+   EX: There are 2 pieces of x plus one piece of 9: 2x + 9 = 23. (x = 7)
+[m7u2 L1 g1] Which equation matches the tape diagram?
+   ANS: 2(x + 6) = 16   (opts: x + 26 = 16 ; 2x + 6 = 16 ; 2x = 16 ; 2(x + 6) = 16)
+   EX: There are 2 equal groups, each x + 6: 2(x + 6) = 16. (x = 2)
+[m7u2 L1 g2] The hanger is balanced. Each triangle is x and each square is 1. What is x?
+   ANS: 1 (1)
+   EX: Left: 3x + 2. Right: 5. Remove 2 from each side: 3x = 3, so x = 1.
+[m7u2 L1 g3] Use the tape diagram to find x.
+   ANS: 5 (5)
+   EX: 3x + 4 = 19. Subtract 4: 3x = 15. Divide by 3: x = 5.
+[m7u2 L1 g4] 3 friends each buy a $x ticket and a $3 drink. They spend $45. Which equation fits?
+   ANS: 3(x + 3) = 45   (opts: 3(x + 3) = 45 ; x + 9 = 3 ; 3x + 3 = 45)
+   EX: Each friend pays x + 3, 3 times: 3(x + 3) = 45. So x = 12.
+[m7u2 L1 g5] 5 tickets cost $x each, plus a single $10 parking fee. The total is $70. Which equation fits?
+   ANS: 5x + 10 = 70   (opts: 5(x + 10) = 70 ; x + 15 = 70 ; 10x + 5 = 70 ; 5x + 10 = 70)
+   EX: 5 tickets at x each is 5x; the fee is added once: 5x + 10 = 70. So x = 12.
+[m7u2 L2 g0] Solve: 3x + 12 = −18 
+   ANS: −10 (-10)
+   EX: Subtract 12: 3x = −30. Divide by 3: x = −10.
+[m7u2 L2 g1] Solve: −9x + 4 = 76 
+   ANS: −8 (-8)
+   EX: Subtract 4: −9x = 72. Divide by −9: x = −8.
+[m7u2 L2 g2] Solve: 0.5x + 2.6 = 4.1 
+   ANS: 3 (3)
+   EX: Subtract 2.6: 0.5x = 1.5. Divide by 0.5: x = 3.
+[m7u2 L2 g3] Solve: x/5 + 9 = 13 
+   ANS: 20 (20)
+   EX: Subtract 9: x/5 = 4. Multiply by 5: x = 20.
+[m7u2 L2 g4] Is x = 7 a solution of 5x − 4 = 31 ?
+   ANS: Yes   (opts: Yes ; No)
+   EX: 5(7) − 4 = 31. It matches.
+[m7u2 L2 g5] Which is the FIRST step to solve 2x + 15 = 21 ?
+   ANS: Subtract 15 from both sides   (opts: Multiply both sides by 2 ; Subtract 15 from both sides ; Add 15 to both sides ; Divide both sides by 2)
+   EX: Undo the addition first: subtract 15. Then divide by 2.
+[m7u2 L3 g0] Solve: 9(x + 8) = 99 
+   ANS: 3 (3)
+   EX: Divide by 9: x + 8 = 11. Then x = 3.
+[m7u2 L3 g1] 7 students each buy a T-shirt costing x dollars plus a $3 sticker. They spend $70. Which equation fits?
+   ANS: 7(x + 3) = 70   (opts: 3(x + 7) = 70 ; 7(x + 3) = 70 ; 7x + 3 = 70 ; x + 21 = 7)
+   EX: Each student pays x + 3, and there are 7 students: 7(x + 3) = 70. So x = 7.
+[m7u2 L3 g2] A kayak rental costs $28 plus $4 per hour. Mia paid $40. Which equation finds h?
+   ANS: 4h + 28 = 40   (opts: h + 32 = 40 ; 28h + 4 = 40 ; 4(h + 28) = 40 ; 4h + 28 = 40)
+   EX: $4 each hour, plus a one-time $28: 4h + 28 = 40. h = 3.
+[m7u2 L3 g3] A gym charges $22 to join plus $6 per class. Leo spent $40. How many classes did he take?
+   ANS: 3 (3)
+   EX: 6c + 22 = 40 → 6c = 18 → c = 3.
+[m7u2 L3 g4] A rectangle's perimeter is 28 cm. Its width is 7 cm. Solve 2(l + 7) = 28 for the length.
+   ANS: 7 (7)
+   EX: Divide by 2: l + 7 = 14. Then l = 7 cm.
+[m7u2 L3 g5] Solve: −5(x − 6) = −15 
+   ANS: 9 (9)
+   EX: Divide by −5: x − 6 = 3. So x = 9.
+[m7u2 L4 g0] Solve: 3x − 6 
+   ANS: x < 5   (opts: x < 15 ; x < −5 ; x > 5 ; x < 5)
+   EX: Add 6: 3x < 15. Divide by 3 (positive, no flip): x < 5.
+[m7u2 L4 g1] Solve: −4x + 8 ≤ 20 
+   ANS: x ≥ −3   (opts: x ≥ −3 ; x ≤ 3 ; x ≤ −3 ; x ≥ 3)
+   EX: Subtract 8: −4x ≤ 12. Divide by −4 and FLIP: x ≥ −3.
+[m7u2 L4 g2] Which graph shows x > 2 ?
+   ANS: Open circle at 2, shaded right   (opts: Open circle at 2, shaded left ; Open circle at 2, shaded right ; Closed circle at 2, shaded left ; Closed circle at 2, shaded right)
+   EX:  do not include the endpoint → open circle. Greater → right.
+[m7u2 L4 g3] You have $68. Each book costs $7. What is the greatest number of books you can buy?
+   ANS: 9 (9)
+   EX: 7b ≤ 68 → b ≤ 9.71. You can only buy whole books: 9.
+[m7u2 L4 g4] Sam has saved $13 and saves $4 each week. What is the fewest weeks until he has at least $65?
+   ANS: 13 (13)
+   EX: 13 + 4w ≥ 65 → 4w ≥ 52 → w ≥ 13. Round up to whole weeks: 13.
+[m7u2 L4 g5] When do you flip the inequality sign?
+   ANS: When multiplying or dividing both sides by a negative   (opts: When adding a negative ; When multiplying or dividing both sides by a negative ; When subtracting ; Whenever there is a negative number)
+   EX: Only multiplying or dividing by a negative reverses the order.
+[m7u2 L5 g0] Which is equivalent to −4(x − 4) ?
+   ANS: −4x + 16   (opts: −4x − 16 ; −4x − 4 ; −4x + 16 ; 4x + 16)
+   EX: −4 · x = −4x and −4 · (−4) = +16.
+[m7u2 L5 g1] Simplify: 9x + 9 − 4(x + 3) 
+   ANS: 5x − 3   (opts: 5x − 3 ; 5x + 6 ; 13x − 3 ; 5x + 21)
+   EX: Distribute: 9x + 9 − 4x − 12. Combine: 5x − 3.
+[m7u2 L5 g2] Simplify: (7x + 3) − (8x − 3) 
+   ANS: −x + 6   (opts: −x + 6 ; −x − 6 ; −x ; 15x + 6)
+   EX: Distribute the minus: 7x + 3 − 8x + 3 = −x + 6.
+[m7u2 L5 g3] Factor: 8x − 12
+   ANS: 4(2x − 3)   (opts: 8(x − 4) ; 2(4x − 12) ; 4(2x − 3) ; 4(2x − 12))
+   EX: GCF 4.
+[m7u2 L5 g4] Evaluate 4(x − 1) + x when x = −2 .
+   ANS: −14 (-14)
+   EX: 4(−2 − 1) + (−2) = 4(−3) + (−2) = −12 + (−2) = −14.
+[m7u2 L5 g5] Which is equivalent to 0.5(8x + 6)?
+   ANS: 4x + 3   (opts: 8.5x + 6.5 ; 4x + 6 ; 4x + 12 ; 4x + 3)
+   EX: 0.5 · 8x = 4x and 0.5 · 6 = 3.
+[m7u3 L1 g0] Two angles are complementary. One measures 78°. What is the other?
+   ANS: 12 (12)
+   EX: Complementary angles add to 90°: 90 − 78 = 12°.
+[m7u3 L1 g1] Find x.
+   ANS: 104 (104)
+   EX: The angles form a straight line, so they are supplementary: x = 180 − 76 = 104°.
+[m7u3 L1 g2] Two lines intersect. One angle is 21°. What is its vertical angle?
+   ANS: 21 (21)
+   EX: Vertical angles are equal: 21°.
+[m7u3 L1 g3] Angles of (3x + 8)° and 124° are supplementary. Find x.
+   ANS: 16 (16)
+   EX: 3x + 8 + 124 = 180 → 3x = 48 → x = 16.
+[m7u3 L1 g4] Angles of (4x)° and 22° are complementary. Find x.
+   ANS: 17 (17)
+   EX: 4x + 22 = 90 → 4x = 68 → x = 17.
+[m7u3 L1 g5] Three angles meet at a point and fill all the way around. Two are 89° and 83°. Find the third.
+   ANS: 188 (188)
+   EX: Angles around a point add to 360°: 360 − 89 − 83 = 188°.
+[m7u3 L2 g0] A triangle has angles of 36° and 83°. What is the third angle?
+   ANS: 61 (61)
+   EX: 180 − 36 − 83 = 61°.
+[m7u3 L2 g1] Can side lengths 4, 3, and 6 form a triangle?
+   ANS: Yes   (opts: Yes ; No)
+   EX: Two shorter sides: 3 + 4 = 7. That is more than 6, so yes.
+[m7u3 L2 g2] Two sides of a triangle are 3 and 8. Which could be the third side?
+   ANS: 6   (opts: 13 ; 6 ; 5 ; 11)
+   EX: The third side must be between 5 and 11 (not equal to either). 6 works.
+[m7u3 L2 g3] A triangle has angles x°, 2x°, and 132°. Find x.
+   ANS: 16 (16)
+   EX: x + 2x + 132 = 180 → 3x = 48 → x = 16.
+[m7u3 L2 g4] Can a triangle have two right angles?
+   ANS: No   (opts: Yes ; Only if isosceles ; Only if it is large ; No)
+   EX: Two right angles already sum to 180°, leaving 0° for the third.
+[m7u3 L3 g0] Find the volume of a rectangular prism 6 by 6 by 6.
+   ANS: 216 (216)
+   EX: V = 6 × 6 × 6 = 216.
+[m7u3 L3 g1] A triangular prism has a triangle base with base 14 and height 3. The prism is 8 long. What is its volume?
+   ANS: 168 (168)
+   EX: B = (1/2) × 14 × 3 = 21. V = 21 × 8 = 168.
+[m7u3 L3 g2] A prism's base has an area of 58 cm². Its height is 10 cm. Find its volume.
+   ANS: 580 (580)
+   EX: V = Bh = 58 × 10 = 580 cm³.
+[m7u3 L3 g3] A box has volume 40 in³. Its base is 5 in by 4 in. What is its height?
+   ANS: 2 (2)
+   EX: 40 = 20 × h → h = 2 in.
+[m7u3 L3 g4] A cylinder is sliced parallel to its base. The cross section is a…
+   ANS: circle   (opts: rectangle ; square ; circle ; triangle)
+   EX: It matches the circular base.
+[m7u3 L4 g0] Find the surface area of a rectangular prism 8 × 2 × 2.
+   ANS: 72 (72)
+   EX: 2(8·2) + 2(8·2) + 2(2·2) = 32 + 32 + 8 = 72.
+[m7u3 L4 g1] Find the surface area of a cube with side length 2.
+   ANS: 24 (24)
+   EX: SA = 6s² = 6 × 4 = 24.
+[m7u3 L4 g2] A triangular prism has right-triangle bases with legs 3 and 4 and hypotenuse 5. It is 11 long. Find its surface area.
+   ANS: 144 (144)
+   EX: Two triangles: 2 × ((1/2)·3·4) = 12. Rectangles: (3 + 4 + 5) × 11 = 132. SA = 144.
+[m7u3 L4 g3] An open-top box (no lid) is 7 × 4 on the bottom and 4 tall. How much cardboard covers its outside?
+   ANS: 116 (116)
+   EX: Bottom 28 + front/back 56 + sides 32 = 116.
+[m7u3 L4 g4] You need to know how much paint covers a box. Which do you find?
+   ANS: Surface area   (opts: Surface area ; Perimeter ; Height ; Volume)
+   EX: Paint covers the faces: surface area.
+[m7u4 L1 g0] Translate (−2, −5) 4 right and 2 down. Where is the image?
+   ANS: (2, −7)   (opts: (−4, −1) ; (−6, −3) ; (2, −7) ; (2, −3))
+   EX: Add 4 to x and −2 to y: (2, −7).
+[m7u4 L1 g1] Reflect (−2, 5) across the x-axis.
+   ANS: (−2, −5)   (opts: (−2, −5) ; (2, 5) ; (5, −2) ; (2, −5))
+   EX: Across the x-axis, negate y: (−2, −5).
+[m7u4 L1 g2] Point P(5, −3) moves to P′(6, −8). Which rule describes this translation?
+   ANS: (x, y) → (x + 1, y − 5)   (opts: (x, y) → (x + 1, y − 5) ; (x, y) → (x − 5, y + 1) ; (x, y) → (x − 1, y + 5) ; (x, y) → (−x, y − 5))
+   EX: x changed by 1 and y changed by −5.
+[m7u4 L1 g3] Which does NOT change in a rigid transformation?
+   ANS: Side lengths and angle measures   (opts: Position ; Orientation always ; Side lengths and angle measures ; Coordinates)
+   EX: Rigid motions preserve size and shape.
+[m7u4 L1 g4] Point A is reflected across the y-axis. Where is A′?
+   ANS: (−6, 6)   (opts: (−6, −6) ; (−6, 6) ; (6, −6) ; (6, 6))
+   EX: A is (6, 6). Across the y-axis, negate x: (−6, 6).
+[m7u4 L2 g0] Rotate (1, −2) 180° about the origin.
+   ANS: (−1, 2)   (opts: (1, 2) ; (−2, −1) ; (−1, 2) ; (2, 1))
+   EX: 180° rotation: (x, y) → (−x, −y) = (−1, 2).
+[m7u4 L2 g1] Rotate (−4, 3) 90° counterclockwise about the origin.
+   ANS: (−3, −4)   (opts: (4, 3) ; (4, −3) ; (3, 4) ; (−3, −4))
+   EX: 90° counterclockwise: (x, y) → (−y, x) = (−3, −4).
+[m7u4 L2 g2] Rotate (−4, 6) 90° clockwise about the origin.
+   ANS: (6, 4)   (opts: (−6, −4) ; (6, 4) ; (−4, −6) ; (4, −6))
+   EX: 90° clockwise: (x, y) → (y, −x) = (6, 4).
+[m7u4 L2 g3] △PQR ≅ △XYZ and ∠Q = 48°. Which angle also measures 48°?
+   ANS: ∠Y   (opts: ∠Y ; ∠Z ; ∠R ; ∠X)
+   EX: Q corresponds to Y.
+[m7u4 L3 g0] Lines m and n are parallel. ∠1 = 123°. What is ∠5?
+   ANS: 123 (123)
+   EX: ∠1 and ∠5: corresponding — equal. So ∠5 = 123°.
+[m7u4 L3 g1] A triangle has interior angles 39° and 52°. What is the exterior angle at the third vertex?
+   ANS: 91 (91)
+   EX: Exterior angle = sum of the two remote interior angles: 39 + 52 = 91°.
+[m7u4 L3 g2] An exterior angle of a triangle is 63°. The two remote interior angles are 41° and (2x)°. Find x.
+   ANS: 11 (11)
+   EX: 41 + 2x = 63 → 2x = 22 → x = 11.
+[m7u4 L3 g3] Same-side interior angles with parallel lines are…
+   ANS: supplementary   (opts: complementary ; vertical ; supplementary ; equal)
+   EX: They add to 180°.
+[m7u4 L3 g4] In a triangle, ∠A = 62° and ∠B = 38°. Find ∠C.
+   ANS: 80 (80)
+   EX: 180 − 62 − 38 = 80°.
+[m7u5 L1 g0] Dilate (6, 2) by scale factor 0.5 centered at the origin.
+   ANS: (3, 1)   (opts: (6.5, 2.5) ; (12, 4) ; (3, 2) ; (3, 1))
+   EX: Multiply each coordinate by 0.5: (3, 1).
+[m7u5 L1 g1] A side of length 5 is dilated by a scale factor of 2.5. What is the new length?
+   ANS: 12.5 (12.5)
+   EX: 5 × 2.5 = 12.5.
+[m7u5 L1 g2] A segment of length 7 becomes 14 after a dilation. What is the scale factor?
+   ANS: 2 (2)
+   EX: k = new ÷ original = 14 ÷ 7 = 2.
+[m7u5 L1 g3] A square of side 3 is dilated by 2. What is the new area?
+   ANS: 36   (opts: 9 ; 36 ; 18 ; 12)
+   EX: New side 6, area 36 (area scales by k² = 4).
+[m7u5 L1 g4] The small triangle has a vertex at (1, 1). After a dilation from the origin, that vertex is at (3, 3). What is the scale factor?
+   ANS: 3   (opts: 6 ; 3 ; 1/3 ; 4)
+   EX: (1, 1) → (3, 3): each coordinate × 3.
+[m7u5 L2 g0] △ABC ~ △DEF. AB = 7, BC = 2, DE = 17.5. What is EF?
+   ANS: 5 (5)
+   EX: Scale factor = 17.5 ÷ 7 = 2.5. EF = 2 × 2.5 = 5.
+[m7u5 L2 g1] A 6 ft person casts a 4 ft shadow. At the same time, a flagpole casts a 15 ft shadow. How tall is the flagpole?
+   ANS: 22.5 (22.5)
+   EX: 6/4 = h/15 → h = 6 × 15 ÷ 4 = 22.5 ft.
+[m7u5 L2 g2] Triangles ABC and XYZ are similar. ∠A = 69°, ∠B = 63°. What is ∠Z (matching ∠C)?
+   ANS: 48 (48)
+   EX: Similar triangles have equal angles. ∠C = 180 − 69 − 63 = 48°, so ∠Z = 48°.
+[m7u5 L2 g3] Triangle 1 has angles 37° and 57°. Triangle 2 has angles 37° and 57°. Must they be similar?
+   ANS: Yes   (opts: Yes ; No)
+   EX: Two pairs of equal angles → similar (AA).
+[m7u5 L2 g4] Is a 3 × 4 rectangle similar to a 6 × 9 rectangle?
+   ANS: No   (opts: Yes ; No)
+   EX: 6 ÷ 3 = 2, but 9 ÷ 4 = 2.25. The ratios differ, so not similar.
+[m7u5 L2 g5] Two rectangles: 3 × 5 and 6 × 10. Are they similar?
+   ANS: Yes   (opts: Yes ; No)
+   EX: 6/3 = 2 and 10/5 = 2. Same scale factor.
+[m7u5 L3 g0] Find the slope of the line through (3, 3) and (5, −3). (Fraction is fine.)
+   ANS: −3 (-3)
+   EX: slope = (−3 − 3) ÷ (5 − 3) = −6 ÷ 2 = −3.
+[m7u5 L3 g1] What is the slope of the line?
+   ANS: 0.5 (0.5)
+   EX: From (0, 0) to (2, 1): rise 1, run 2. Slope = 0.5.
+[m7u5 L3 g2] A line goes through the origin and (1, 3). Which is its equation?
+   ANS: y = 3x   (opts: y = x + 3 ; y = (1/3)x ; y = 3x ; x = 3y)
+   EX: Slope = 3 ÷ 1 = 3. Through origin: y = 3x.
+[m7u5 L3 g3] A line rises 6 for every 2 it runs. Its slope is…
+   ANS: 3   (opts: 1/3 ; 4 ; 3 ; 12)
+   EX: 6 ÷ 2 = 3.
+[m7u5 L3 g4] A line through the origin has slope 2. What is y when x = 2?
+   ANS: 4 (4)
+   EX: y = 2x = 2 × 2 = 4.
+[m7u6 L1 g0] Car A: d = 50t . Car B travels 240 miles in 4 hours. Which is faster?
+   ANS: Car B   (opts: Car B ; Car A ; They are the same speed)
+   EX: A: 50 mph. B: 240 ÷ 4 = 60 mph.
+[m7u6 L1 g1] What is the rate of change shown in the table? | x 2 4 6 | y 6 12 18 
+   ANS: 3 (3)
+   EX: 6 ÷ 2 = 3. (Check: 12 ÷ 4 = 3.)
+[m7u6 L1 g2] Two lines are graphed. Which has the greater rate of change?
+   ANS: Line 2 (dashed)   (opts: Line 2 (dashed) ; Line 1 (solid) ; They are equal)
+   EX: Line 1 has slope 4; line 2 has slope 6. The steeper line has the greater rate.
+[m7u6 L1 g3] A pump moves 24 gallons every 2 minutes. At this rate, how many gallons in 7 minutes?
+   ANS: 84 (84)
+   EX: Rate = 24 ÷ 2 = 12 gal/min. 12 × 7 = 84.
+[m7u6 L1 g4] On a distance-time graph, a horizontal segment means…
+   ANS: the object is not moving   (opts: it is going backward ; time stopped ; the object is not moving ; it is moving fastest)
+   EX: Distance is not changing as time passes: stopped.
+[m7u6 L2 g0] Find the slope through (2, 1) and (−2, 6).
+   ANS: −5/4 (-1.25)
+   EX: m = (6 − (1)) ÷ (−2 − (2)) = 5 ÷ −4 = −(5/4).
+[m7u6 L2 g1] What is the slope of this line?
+   ANS: −4 (-4)
+   EX: From the y-intercept (0, 0), move 1 right: y changes by −4. Slope = −4.
+[m7u6 L2 g2] What is the slope shown by the table? | x −2 −1 0 1 | y −1 1 3 5 
+   ANS: 2 (2)
+   EX: y changes by 2 each time x increases by 1.
+[m7u6 L2 g3] What is the slope of a horizontal line?
+   ANS: 0   (opts: −1 ; undefined ; 0 ; 1)
+   EX: y never changes: rise 0 → slope 0.
+[m7u6 L3 g0] In y = −2x + 8 , what are the slope and y-intercept?
+   ANS: slope −2, y-intercept 8   (opts: slope 2, y-intercept 8 ; slope −2, y-intercept 8 ; slope −2, y-intercept −8 ; slope 8, y-intercept −2)
+   EX: y = mx + b: m = −2, b = 8.
+[m7u6 L3 g1] Which equation matches the graph?
+   ANS: y = −x + 2   (opts: y = −x − 2 ; y = −x + 2 ; y = 2x − 1 ; y = x + 2)
+   EX: It crosses the y-axis at 2 and has slope −1.
+[m7u6 L3 g2] A taxi ride costs C = 7m + 16 dollars for m miles. What does 16 represent?
+   ANS: The starting fee before any miles   (opts: The cost per mile ; The starting fee before any miles ; The number of miles ; The total for 6 miles)
+   EX: 16 is the y-intercept: the cost when m = 0.
+[m7u6 L3 g3] For y = 3x − 1 , find y when x = 1 .
+   ANS: 2 (2)
+   EX: y = 3(1) − 1 = 3 − 1 = 2.
+[m7u6 L3 g4] A tank starts with 293 liters and drains 11 liters per minute. Using V = −11t + 293 , how much is left after 6 minutes?
+   ANS: 227 (227)
+   EX: V = −11(6) + 293 = 227 liters.
+[m7u6 L3 g5] Which equation has a slope of −2 and a y-intercept of 5?
+   ANS: y = −2x + 5   (opts: y = 5x − 2 ; y = 2x + 5 ; y = −2x − 5 ; y = −2x + 5)
+   EX: m = −2, b = 5.
+[m7u6 L4 g0] Which line has slope −4 and passes through (−2, 15)?
+   ANS: y = −4x + 7   (opts: y = −4x + 15 ; y = −4x + 7 ; y = −4x − 7 ; y = 4x + 7)
+   EX: 15 = −4(−2) + b → b = 7. So y = −4x + 7.
+[m7u6 L4 g1] Which line passes through (−3, −1) and (0, −4)?
+   ANS: y = −x − 4   (opts: y = −x − 4 ; y = x − 4 ; y = −x − 2 ; y = −4x − 1)
+   EX: m = −3 ÷ 3 = −1. Then b = −4.
+[m7u6 L4 g2] Which equation matches the table? | x 0 1 2 3 | y −8 −13 −18 −23 
+   ANS: y = −5x − 8   (opts: y = −5x − 13 ; y = −5x − 8 ; y = 5x − 8 ; y = −8x − 5)
+   EX: When x = 0, y = −8 (that's b). y changes by −5 each step (that's m).
+[m7u6 L4 g3] Zoe has $20 and saves $9 each week. Which equation gives her savings S after w weeks?
+   ANS: S = 9w + 20   (opts: S = 9w + 20 ; S = 9w − 20 ; S = 29w ; S = 20w + 9)
+   EX: Start (b) = 20, rate (m) = 9: S = 9w + 20.
+[m7u6 L4 g4] Which is the equation of the horizontal line through (−3, −1)?
+   ANS: y = −1   (opts: y = −3x ; y = x + 2 ; y = −1 ; x = −3)
+   EX: A horizontal line keeps the same y: y = −1.
+[m7u6 L4 g5] A line has slope −4 and passes through (4, −20). What is its y-intercept?
+   ANS: −4 (-4)
+   EX: −20 = −4(4) + b → b = −20 − −16 = −4.
+[m7u6 L5 g0] Is (3, −1) a solution to 2x + 2y = 4 ?
+   ANS: Yes   (opts: Yes ; No)
+   EX: 2(3) + 2(−1) = 4 = 4 ✓
+[m7u6 L5 g1] In 6x + 2y = −4 , what is y when x = −1?
+   ANS: 1 (1)
+   EX: 6(−1) + 2y = −4 → 2y = 2 → y = 1.
+[m7u6 L5 g2] Find the x-intercept of 3x + 3y = 27 . (Give the x-value.)
+   ANS: 9 (9)
+   EX: Set y = 0: 3x = 27 → x = 9.
+[m7u6 L5 g3] Find the y-intercept of 2x + 3y = 6 . (Give the y-value.)
+   ANS: 2 (2)
+   EX: Set x = 0: 3y = 6 → y = 2.
+[m7u6 L5 g4] Which is 3x + y = 8 written in slope-intercept form?
+   ANS: y = −3x + 8   (opts: y = −3x − 8 ; y = −3x + 8 ; y = 8x − 3 ; y = 3x + 8)
+   EX: Subtract 3x from both sides: y = −3x + 8.
+[m7u6 L5 g5] Adult tickets cost $8 and kid tickets cost $4: 8a + 4k = 52 . If 5 adult tickets were bought, how many kid tickets?
+   ANS: 3 (3)
+   EX: 8(5) + 4k = 52 → 4k = 12 → k = 3.
+[m7u7 L1 g0] Solve: 9x + 5 = 5x + 33 
+   ANS: 7 (7)
+   EX: Subtract 5x: 4x + 5 = 33. Then 4x = 28, so x = 7.
+[m7u7 L1 g1] Solve: 4(x + 4) = (x + 1) + 30 
+   ANS: 5 (5)
+   EX: Distribute: 4x + 16 = x + 31. Subtract 1x: 3x + 16 = 31. So 3x = 15 and x = 5.
+[m7u7 L1 g2] Solve: (1/2)x + 6 = (1/3)x + 8
+   ANS: 12 (12)
+   EX: Multiply everything by 6: 3x + 36 = 2x + 48. Subtract 2x: x = 12.
+[m7u7 L1 g3] Solve: 7x + 8 = 10x − 10 
+   ANS: 6 (6)
+   EX: Subtract 7x: 8 = 3x − 10. Then 3x = 18, x = 6.
+[m7u7 L1 g4] Plan A costs $135 plus $39 per month. Plan B costs $105 plus $49 per month. After how many months do they cost the same?
+   ANS: 3 (3)
+   EX: 135 + 39m = 105 + 49m → 30 = 10m → m = 3.
+[m7u7 L2 g0] How many solutions: 3x + 9 = 5x + 9 ?
+   ANS: One solution   (opts: One solution ; No solution ; Infinitely many solutions)
+   EX: The x-coefficients are different, so exactly one x works.
+[m7u7 L2 g1] How many solutions: 3(x + 5) = 3x + 16 ?
+   ANS: No solution   (opts: No solution ; One solution ; Infinitely many solutions)
+   EX: Distribute: 3x + 15 = 3x + 16. 15 ≠ 16 → no solution.
+[m7u7 L2 g2] Which value of ? makes 3x + 5 = ?x + 6 have NO solution?
+   ANS: 3   (opts: 5 ; 4 ; 6 ; 3)
+   EX: With the same x-coefficient (3) and different constants (5 vs 6), there is no solution.
+[m7u7 L2 g3] Solving an equation gives 4 = −1. How many solutions?
+   ANS: None   (opts: One ; Infinitely many ; x = −1 ; None)
+   EX: A false statement means no value works.
+[m7u7 L3 g0] Solve the system: y = 2x + 9 and y = −2x − 11 
+   ANS: (−5, −1)   (opts: (−5, 1) ; (5, −1) ; (−1, −5) ; (−5, −1))
+   EX: Set equal: 2x + 9 = −2x − 11 → 4x = −20 → x = −5. Then y = −1.
+[m7u7 L3 g1] What is the solution to the system graphed?
+   ANS: (−4, −2)   (opts: (0, −6) ; (−2, −4) ; (0, 2) ; (−4, −2))
+   EX: The lines cross at (−4, −2).
+[m7u7 L3 g2] Is (−1, 2) a solution to the system 2x + 2y = 0 and y = x + 4 ?
+   ANS: No   (opts: Yes ; No)
+   EX: Check both: 2(−1) + 2(2) = 2 ✗; −1 + 4 = 3 ✗.
+[m7u7 L3 g3] How many solutions does the system have? y = −3x − 4 and y = −3x − 1 
+   ANS: No solution   (opts: No solution ; One solution ; Infinitely many solutions)
+   EX: Same slope (−3), different y-intercepts: parallel lines never meet.
+[m7u7 L3 g4] Solve the system for x: y = 3x + 5 and x + y = 9 .
+   ANS: 1 (1)
+   EX: Substitute: x + 3x + 5 = 9 → 4x + 5 = 9 → 4x = 4 → x = 1.
+[m7u7 L4 g0] Adult tickets cost $8 and child tickets cost $7. A group bought 17 tickets for $124. How many adult tickets?
+   ANS: 5 (5)
+   EX: a + c = 17, 8a + 7c = 124. Substitute c = 17 − a: 8a + 7(17 − a) = 124 → a = 5 → a = 5.
+[m7u7 L4 g1] Two numbers add to 44. Their difference is 16. What is the larger number?
+   ANS: 30 (30)
+   EX: x + y = 44 and x − y = 16. Add: 2x = 60, x = 30.
+[m7u7 L4 g2] A farm has chickens (2 legs) and cows (4 legs): 27 animals and 94 legs in total. How many cows?
+   ANS: 20 (20)
+   EX: c + w = 27, 2c + 4w = 94. Substitute c = 27 − w: 2(27 − w) + 4w = 94 → 2w = 40 → w = 20.
+[m7u7 L4 g3] Solve: x + y = 9 and x − y = 5 
+   ANS: (7, 2)   (opts: (9, 5) ; (7, 2) ; (−7, −2) ; (2, 7))
+   EX: Add the equations: 2x = 14 → x = 7. Then y = 9 − (7) = 2.
+[m7u7 L4 g4] Gym A: $32 + $7 per visit. Gym B: $2 + $10 per visit. After how many visits is the cost the same?
+   ANS: 10 (10)
+   EX: 32 + 7v = 2 + 10v → 30 = 3v → v = 10.
+[m7u8 L1 g0] Is this relation a function? | x 1 3 5 5 | y 7 10 9 5 
+   ANS: No   (opts: Yes ; No)
+   EX: Input 5 has two different outputs, so it is not a function.
+[m7u8 L1 g1] Is {(1, 9), (2, 2), (3, 2), (4, 2)} a function?
+   ANS: Yes   (opts: Yes ; No)
+   EX: Each input appears once.
+[m7u8 L1 g2] Is "input a birthday, output a student with that birthday" a function?
+   ANS: No   (opts: No ; Yes)
+   EX: One birthday could match several students.
+[m7u8 L1 g3] For the function y = 4x , what is the output for input 4?
+   ANS: 16 (16)
+   EX: y = 4(4) + 0 = 16.
+[m7u8 L2 g0] Is the function in this table linear? | x 0 1 2 3 | y 3 4 7 12 
+   ANS: No   (opts: Yes ; No)
+   EX: Differences are 1, 3, 5: not constant, so nonlinear.
+[m7u8 L2 g1] The perimeter of a square as a function of its side length is…
+   ANS: linear   (opts: constant ; nonlinear ; not a function ; linear)
+   EX: P = 4s is a line through the origin.
+[m7u8 L2 g2] Function A: y = 4x + 7 . Function B: | x 0 1 2 | y 1 7 13 Which has the greater rate of change?
+   ANS: Function B   (opts: Function B ; Function A ; They are equal)
+   EX: A’s rate is 4. B’s rate is 6 (y goes up 6 per step).
+[m7u8 L2 g3] Function A: y = 5x + 7 . Function B: | x 0 2 4 | y 4 14 24 Which has the greater initial value (y when x = 0)?
+   ANS: Function A   (opts: Function A ; Function B ; They are equal)
+   EX: A starts at 7. B starts at 4.
+[m7u8 L2 g4] A linear function has initial value 16 and rate of change 5. What is its output when the input is 8?
+   ANS: 56 (56)
+   EX: y = 5x + 16 = 5(8) + 16 = 56.
+[m7u8 L3 g0] The graph shows a hiker's distance from camp. What happens between x = 2 and x = 5?
+   ANS: The hiker is stopped   (opts: The hiker is stopped ; The hiker walks away from camp ; The hiker walks toward camp ; The hiker is at camp)
+   EX: The graph is flat from 2 to 5: distance doesn't change.
+[m7u8 L3 g1] Read the graph. What is y when x = 3?
+   ANS: 8 (8)
+   EX: Go up from x = 3 to the graph; it is at height 8.
+[m7u8 L3 g2] On which interval is the function decreasing?
+   ANS: From x = 5 to x = 10   (opts: From x = 0 to x = 3 ; From x = 3 to x = 5 ; From x = 5 to x = 10 ; It never decreases)
+   EX: The graph goes down from x = 5 to 10.
+[m7u8 L3 g3] On a distance-from-home graph, a line going down means you are…
+   ANS: getting closer to home   (opts: getting closer to home ; going faster always ; stopped ; getting farther from home)
+   EX: Distance from home is decreasing.
+[m7u8 L4 g0] Find the volume of a cylinder with radius 8 and height 10. Use 3.14; round to the nearest tenth.
+   ANS: 2009.6 (2009.6)
+   EX: V = πr²h ≈ 3.14 × 64 × 10 = 2009.6.
+[m7u8 L4 g1] What is the exact volume of a cone with radius 4 and height 9?
+   ANS: 48π   (opts: 24π ; 12π ; 48π ; 144π)
+   EX: V = (1/3)πr²h = (1/3) · π · 16 · 9 = 48π.
+[m7u8 L4 g2] What is the exact volume of a sphere with radius 9?
+   ANS: 972π   (opts: 324π ; 729π ; 1458π ; 972π)
+   EX: V = (4/3)πr³ = (4/3) · 729π = 972π.
+[m7u8 L4 g3] A cone has radius 2 and height 10. Use 3.14 and round to the nearest tenth to find its volume.
+   ANS: 41.9 (41.9)
+   EX: V = (1/3) × 3.14 × 4 × 10 ≈ 41.9.
+[m7u8 L4 g4] A cylinder has volume 144π cm³ and radius 6 cm. What is its height?
+   ANS: 4 (4)
+   EX: πr²h = 144π → 36h = 144 → h = 4 cm.
+[m7u8 L4 g5] A cone and a cylinder have the same base and height. The cylinder holds 60 cm³. The cone holds…
+   ANS: 20 cm³   (opts: 20 cm³ ; 180 cm³ ; 30 cm³ ; 60 cm³)
+   EX: A cone is 1/3 of the matching cylinder.
+[m7u9 L1 g0] Simplify: 2^3 · 2^4
+   ANS: 2^7   (opts: 2^12 ; 4^7 ; 2^7 ; 2^1)
+   EX: Same base, multiply → add exponents: 3 + 4 = 7.
+[m7u9 L1 g1] Simplify: 5^13 ÷ 5^6
+   ANS: 5^7   (opts: 5^19 ; 5^7 ; 25^7 ; 5^78)
+   EX: Same base, divide → subtract exponents: 13 − 6 = 7.
+[m7u9 L1 g2] Simplify: (3^2)^2
+   ANS: 3^4   (opts: 3^5 ; 6^2 ; 3^4)
+   EX: Power of a power → multiply: 2 × 2 = 4.
+[m7u9 L1 g3] Find the value: 2^2 · 2^2 ÷ 2^1 = 2^?. What is the exponent?
+   ANS: 3 (3)
+   EX: 2 + 2 − 1 = 3.
+[m7u9 L1 g4] Which is NOT equal to 3⁸?
+   ANS: 3⁴ + 3⁴   (opts: 3⁴ · 3⁴ ; (3⁴)² ; 3¹⁰ ÷ 3² ; 3⁴ + 3⁴)
+   EX: Adding powers does not add exponents: 3⁴ + 3⁴ = 2·3⁴.
+[m7u9 L1 g5] Evaluate: 3^4 ÷ 3^1
+   ANS: 27 (27)
+   EX: 3^4 ÷ 3^1 = 3^3 = 27.
+[m7u9 L2 g0] What is 48^0?
+   ANS: 1 (1)
+   EX: Any nonzero number to the 0 power equals 1.
+[m7u9 L2 g1] Write 5^−2 as a fraction.
+   ANS: 1/25 (0.04)
+   EX: 5^−2 = 1/5^2 = 1/25.
+[m7u9 L2 g2] Simplify: 2^4 · 2^2
+   ANS: 2^6   (opts: 2^6 ; 4^6 ; 2^−6 ; 2^8)
+   EX: Add exponents: 4 + (2) = 6.
+[m7u9 L2 g3] Simplify: 7^1 ÷ 7^3
+   ANS: 7^−2   (opts: 7^2 ; 7^4 ; −7^2 ; 7^−2)
+   EX: Subtract: 1 − 3 = −2.
+[m7u9 L2 g4] What is 10⁻²?
+   ANS: 0.01   (opts: −100 ; 0.01 ; 0.1 ; −20)
+   EX: 10⁻² = 1/100 = 0.01.
+[m7u9 L3 g0] Write 540,000,000 in scientific notation.
+   ANS: 5.4 × 10^8   (opts: 54 × 10^7 ; 5.4 × 10^−8 ; 5.4 × 10^8 ; 5.4 × 10^9)
+   EX: Move the decimal 8 places left to get 5.4: 5.4 × 10^8.
+[m7u9 L3 g1] Write 0.054 in scientific notation.
+   ANS: 5.4 × 10^−2   (opts: 5.4 × 10^−3 ; 54 × 10^−2 ; 5.4 × 10^2 ; 5.4 × 10^−2)
+   EX: Move the decimal 2 places right to get 5.4: 5.4 × 10^−2.
+[m7u9 L3 g2] Write 6.6 × 10^6 in standard form.
+   ANS: 6,600,000 (6600000)
+   EX: Move the decimal 6 places right: 6,600,000.
+[m7u9 L3 g3] Which is smallest?
+   ANS: 4 × 10⁻⁶   (opts: 4 × 10⁻⁶ ; 9 × 10⁻⁶ ; 4 × 10⁻⁵ ; 1 × 10⁻⁴)
+   EX: 10⁻⁶ is the smallest power, and 4 < 9.
+[m7u9 L3 g4] Which is greater?
+   ANS: 8 × 10^4   (opts: 8 × 10^4 ; 5 × 10^3 ; They are equal)
+   EX: 8 × 10^4 = 80,000 and 5 × 10^3 = 5000.
+[m7u9 L4 g0] Compute: (8 × 10^2)(3 × 10^8)
+   ANS: 2.4 × 10^11   (opts: 2.4 × 10^10 ; 2.4 × 10^16 ; 2.4 × 10^11 ; 11 × 10^10)
+   EX: 8 × 3 = 24; exponents 2 + 8 = 10. 24 × 10^10 = 2.4 × 10^11.
+[m7u9 L4 g1] Compute: (4 × 10^7) ÷ (2 × 10^2)
+   ANS: 2 × 10^5   (opts: 2 × 10^5 ; 2 × 10^4 ; 2 × 10^6 ; 8 × 10^5)
+   EX: 4 ÷ 2 = 2; 7 − 2 = 5.
+[m7u9 L4 g2] Compute: 7.9 × 10^4 + 1 × 10^3
+   ANS: 8 × 10^4   (opts: 8 × 10^4 ; 8 × 10^3 ; 8.9 × 10^4 ; 8.9 × 10^7)
+   EX: Rewrite 1 × 10^3 = 0.1 × 10^4. Then 7.9 + 0.1 = 8.
+[m7u9 L4 g3] A country has 6 × 10^10 people. A town has 2 × 10^3 people. How many times as many people does the country have?
+   ANS: 30,000,000 (30000000)
+   EX: (6 ÷ 2) × 10^10−3 = 3 × 10^7 = 30,000,000.
+[m7u9 L4 g4] (9 × 10⁴) ÷ (3 × 10⁻²) = ?
+   ANS: 3 × 10⁶   (opts: 3 × 10⁻⁸ ; 3 × 10² ; 6 × 10⁶ ; 3 × 10⁶)
+   EX: 9 ÷ 3 = 3; 4 − (−2) = 6.
+[m7u10 L1 g0] What is √25?
+   ANS: 5 (5)
+   EX: 5² = 25, so √25 = 5.
+[m7u10 L1 g1] What is ∛729?
+   ANS: 9 (9)
+   EX: 9³ = 729, so ∛729 = 9.
+[m7u10 L1 g2] Solve: x² = 100 
+   ANS: x = 10 or x = −10   (opts: x = 10 or x = −10 ; x = −10 only ; x = 10 only ; x = 50)
+   EX: Both 10² and (−10)² equal 100.
+[m7u10 L1 g3] Solve: x³ = 1 
+   ANS: 1 (1)
+   EX: ∛(1) = 1 because (1)³ = 1.
+[m7u10 L1 g4] A square has an area of 196 cm². What is its side length?
+   ANS: 14 (14)
+   EX: side = √196 = 14 cm.
+[m7u10 L1 g5] A cube has a volume of 64 in³. What is the length of one edge?
+   ANS: 4 (4)
+   EX: edge = ∛64 = 4 in.
+[m7u10 L1 g6] What is ∛(−8)?
+   ANS: −2   (opts: −2 ; not possible ; −4 ; 2)
+   EX: (−2)³ = −8.
+[m7u10 L1 g7] What is the area of the tilted square? (Each grid square is 1 square unit.)
+   ANS: 8 (8)
+   EX: Draw the square around it: (4)² = 16. Subtract the 4 corner triangles, each (1/2) · 2 · 2: 16 − 8 = 8.
+[m7u10 L1 g8] A tilted square has area 8 square units. What is its side length?
+   ANS: √8   (opts: 4 ; 8 ; √16 ; √8)
+   EX: Side length = √area = √8.
+[m7u10 L1 g9] Estimate √42 to the nearest tenth.
+   ANS: 6.5 (6.5)
+   EX: 6² = 36 and 7² = 49. √42 ≈ 6.5.
+[m7u10 L1 g10] ∛135 is between which two whole numbers?
+   ANS: 5 and 6   (opts: 6 and 7 ; 11 and 12 ; 4 and 5 ; 5 and 6)
+   EX: 5³ = 125 and 6³ = 216. 135 is between them.
+[m7u10 L2 g0] Which number is irrational?
+   ANS: √13   (opts: 0.25 ; 5/7 ; √13 ; √16)
+   EX: 13 is not a perfect square, so √13 is irrational.
+[m7u10 L2 g1] √8 is between which two whole numbers?
+   ANS: 2 and 3   (opts: 1 and 2 ; 2 and 3 ; 3 and 4 ; 4 and 5)
+   EX: 2² = 4 and 3² = 9. 8 is between them.
+[m7u10 L2 g2] Write 0.5555… (the 5 repeats) as a fraction.
+   ANS: 5/9 (0.555555556)
+   EX: x = 0.555…, 10x = 5.555… Subtract: 9x = 5, so x = (5/9).
+[m7u10 L2 g3] Write 0.121212… (the "12" repeats) as a fraction.
+   ANS: 4/33 (0.121212121)
+   EX: x = 0.12…, 100x − x = 12, so 99x = 12 and x = (12/99) = (4/33).
+[m7u10 L2 g4] Which is the greatest?
+   ANS: √30   (opts: √18 ; π ; 4.1 ; √30)
+   EX: Approximate: π ≈ 3.14, 4.1 ≈ 4.10, √18 ≈ 4.24, √30 ≈ 5.48.
+[m7u10 L3 g0] A right triangle has legs 7 and 24. How long is the hypotenuse?
+   ANS: 25 (25)
+   EX: c² = 7² + 24² = 49 + 576 = 625. c = 25.
+[m7u10 L3 g1] A right triangle has a leg of 9 and a hypotenuse of 41. Find the other leg.
+   ANS: 40 (40)
+   EX: 9² + b² = 41² → b² = 1681 − 81 = 1600 → b = 40.
+[m7u10 L3 g2] A right triangle has legs 4 and 5. Find the hypotenuse to the nearest tenth.
+   ANS: 6.4 (6.4)
+   EX: c² = 16 + 25 = 41. c = √41 ≈ 6.4.
+[m7u10 L3 g3] Is a triangle with sides 3, 4, and 6 a right triangle?
+   ANS: No   (opts: Yes ; No)
+   EX: 3² + 4² = 25; 6² = 36. Not equal → not a right triangle.
+[m7u10 L3 g4] In a right triangle, which side is the hypotenuse?
+   ANS: The side across from the right angle   (opts: The side next to the right angle ; The shortest side ; Any leg ; The side across from the right angle)
+   EX: The hypotenuse is opposite the 90° angle and is the longest side.
+[m7u10 L4 g0] Find the distance between (0, 1) and (−3, −3).
+   ANS: 5 (5)
+   EX: Horizontal: 3, vertical: 4. √(9 + 16) = √25 = 5.
+[m7u10 L4 g1] A 15 ft ladder leans against a wall. Its base is 9 ft from the wall. How high up the wall does it reach?
+   ANS: 12 (12)
+   EX: 9² + h² = 15² → h² = 144 → h = 12 ft.
+[m7u10 L4 g2] A rectangle is 5 cm by 12 cm. How long is its diagonal?
+   ANS: 13 (13)
+   EX: The diagonal is the hypotenuse: √(25 + 144) = 13 cm.
+[m7u10 L4 g3] Ana walks 6 blocks north, then 8 blocks east. How far is she from where she started, in a straight line?
+   ANS: 10 (10)
+   EX: North and east are at a right angle: √(36 + 64) = 10 blocks.
+[m7u10 L4 g4] Find the distance between (0, 0) and (4, 4) to the nearest tenth.
+   ANS: 5.7 (5.7)
+   EX: √(16 + 16) = √32 ≈ 5.7.
+[m7u10 L4 g5] A box is 3 in by 4 in by 12 in. How long is the longest straight rod that fits inside (corner to opposite corner)?
+   ANS: 13 (13)
+   EX: Base diagonal: √(9 + 16) = 5. Then √(5² + 12²) = √169 = 13 in.
+[m7u11 L1 g0] A bag has 7 red, 6 blue, and 6 green marbles. What is P(blue)? (Fraction.)
+   ANS: 6/19 (0.315789474)
+   EX: 6 blue out of 19 total = (6/19).
+[m7u11 L1 g1] Roll a fair number cube (1–6). What is P(a number greater than 4)? (Fraction.)
+   ANS: 1/3 (0.333333333)
+   EX: 2 favorable out of 6 → (1/3).
+[m7u11 L1 g2] The probability of winning a game is 0.2. What is the probability of NOT winning? (Decimal.)
+   ANS: 0.8 (0.8)
+   EX: 1 − 0.2 = 0.8.
+[m7u11 L1 g3] A probability of 0 means the event is…
+   ANS: impossible   (opts: impossible ; certain ; unlikely but possible ; likely)
+   EX: 0 = impossible.
+[m7u11 L1 g4] A raffle has 25 tickets. You bought 7. What is the probability you win? (Fraction.)
+   ANS: 7/25 (0.28)
+   EX: 7 out of 25 = (7/25).
+[m7u11 L2 g0] A shirt comes in 3 colors and 4 sizes. How many color-size combinations are there?
+   ANS: 12 (12)
+   EX: 3 × 4 = 12.
+[m7u11 L2 g1] Flip a coin and roll a number cube. What is P(tails and a number less than 3)? (Fraction.)
+   ANS: 1/6 (0.166666667)
+   EX: 12 total outcomes; 2 favorable → (1/6).
+[m7u11 L2 g2] Roll two number cubes. What is P(the sum is 2)? (Fraction.)
+   ANS: 1/36 (0.027777778)
+   EX: There are 36 outcomes. 1 of them sum to 2 → (1/36).
+[m7u11 L2 g3] The probability of an event is (1/4). About how many times should it happen in 600 trials?
+   ANS: 150 (150)
+   EX: (1/4) × 600 = 150.
+[m7u11 L2 g4] A thumbtack was tossed 40 times and landed point-up 16 times. What is the experimental probability of point-up? (Fraction or decimal.)
+   ANS: 2/5 (0.4)
+   EX: 16 ÷ 40 = (2/5) = 0.4.
+[m7u11 L2 g5] P(rolling a 6 twice in a row with a fair cube) = ?
+   ANS: 1/36   (opts: 2/6 ; 1/36 ; 1/6 ; 1/12)
+   EX: 1/6 × 1/6 = 1/36.
+[m7u11 L3 g0] A player makes 70% of free throws. Which simulation fits one shot?
+   ANS: Draw one slip from a bag with 7 “make” and 3 “miss” slips   (opts: Draw one slip from a bag with 7 “make” and 3 “miss” slips ; Draw from 7 “make” and 7 “miss” slips ; Flip a coin ; Roll a number cube and count 1–2 as a make)
+   EX: 7 out of 10 = 70%, the same as the real chance.
+[m7u11 L3 g1] In 20 simulated trials, the event happened 7 times. What is the estimated probability? (Fraction or decimal.)
+   ANS: 7/20 (0.35)
+   EX: 7 ÷ 20 = (7/20) ≈ 0.35.
+[m7u11 L3 g2] A spinner has 2 equal sections, 1 shaded. You spin it 120 times. About how many times will it land on shaded?
+   ANS: 60 (60)
+   EX: P = (1/2). (1/2) × 120 = 60.
+[m7u11 L3 g3] Two students each took three random samples from the same population and found the sample means. Student A: 66, 65, 67. Student B: 70, 62, 56. Which student most likely used larger samples?
+   ANS: Student A   (opts: Student A ; Student B ; They used the same size)
+   EX: Larger samples vary less. A’s means are closer together (66, 65, 67).
+[m7u11 L4 g0] A town surveys people at a gym about how often they exercise. The sample is…
+   ANS: biased   (opts: a census ; biased ; random ; representative)
+   EX: Gym-goers likely exercise more than the general population.
+[m7u11 L4 g1] In a random sample of 40 students, 20 walk to school. About how many of the 1200 students in the school walk?
+   ANS: 600 (600)
+   EX: 20/40 = 0.5. 0.5 × 1200 = 600.
+[m7u11 L4 g2] A factory tests a random sample of 20 bulbs; 1 are defective. About how many defective bulbs would you expect in 1000?
+   ANS: 50 (50)
+   EX: 1/20 × 1000 = 50.
+[m7u11 L4 g3] Scientists tag 90 fish and release them. Later, they catch 72 fish and 24 are tagged. Estimate the number of fish in the lake.
+   ANS: 270 (270)
+   EX: Tagged fraction in sample: 24/72 = (1/3). So 90 is about (1/3) of all fish: 90 × 3 = 270.
+[m7u11 L5 g0] Group A mean: 56. Group B mean: 65. Both have a MAD of 6. The difference is how many MADs?
+   ANS: 1.5 (1.5)
+   EX: (65 − 56) ÷ 6 = 9 ÷ 6 = 1.5.
+[m7u11 L5 g1] Plant A’s mean height is 42 cm, plant B’s is 46 cm. Both have MAD 4 cm. Is the difference meaningful?
+   ANS: No — less than 2 MADs apart   (opts: No — less than 2 MADs apart ; Yes — more than 2 MADs apart)
+   EX: Difference 4 ÷ MAD 4 = 1 MAD.
+[m7u11 L5 g2] Two samples have very similar means but one has a much larger MAD. What does that mean?
+   ANS: One group’s values are much more spread out   (opts: Nothing ; One group is larger on average ; One group’s values are much more spread out ; The samples are biased)
+   EX: MAD measures spread, not center.
+[m7u11 L5 g3] Sample A: 7, 8, 8. Sample B: 19, 19, 16. What is the difference between the sample means (B − A)? Round to the nearest tenth.
+   ANS: 10.3 (10.3)
+   EX: Mean A = 7.67, Mean B = 18. Difference ≈ 10.3.
+[m7u11 L5 g4] Class A: min 16, Q1 24, median 26, Q3 32, max 36. Class B: min 13, Q1 22, median 25, Q3 29, max 36. Which class has the greater median?
+   ANS: Class A   (opts: Class A ; Class B ; They are equal)
+   EX: Medians: A = 26, B = 25. (IQRs: A = 8, B = 7.)
+[m7u12 L1 g0] What kind of association does the scatter plot show?
+   ANS: No association   (opts: No association ; Positive association ; Negative association)
+   EX: The points show no clear upward or downward trend.
+[m7u12 L1 g1] A car’s age vs. its value most likely shows…
+   ANS: a negative association   (opts: perfect association ; a negative association ; a positive association ; no association)
+   EX: Older cars tend to be worth less.
+[m7u12 L1 g2] Which point is an outlier?
+   ANS: (2.5, 7)   (opts: (3, 2.6) ; (5, 5.5) ; (2.5, 7) ; (1, 1.4))
+   EX: (2.5, 7) is far from the trend of the other points.
+[m7u12 L1 g3] The points lie very close to a straight line going up from left to right. How would you describe the association?
+   ANS: Strong positive linear association   (opts: Strong negative linear association ; Strong positive linear association ; Weak positive association ; No association)
+   EX: Points close to a line → strong and linear. Up to the right → positive.
+[m7u12 L2 g0] A line of fit is y = 10x + 40 . Predict y when x = 4.
+   ANS: 80 (80)
+   EX: y = 10(4) + 40 = 80.
+[m7u12 L2 g1] A line of fit for plant height (cm) vs. weeks is h = 8w + 17 . What does 8 mean?
+   ANS: The plant grows about 8 cm each week   (opts: The plant grows about 8 cm each week ; The plant will be 8 cm tall ; The plant started at 8 cm ; The plant grows for 8 weeks)
+   EX: The slope is the change in height per week.
+[m7u12 L2 g2] A line of fit is y = 4x + 4 . An actual data point is (8, 39). What is the residual (actual − predicted)?
+   ANS: 3 (3)
+   EX: Predicted: 36. Residual = 39 − 36 = 3.
+[m7u12 L2 g3] A line of fit for a phone battery is B = −3t + 98 (B in %, t in hours). Which is the best interpretation of the slope?
+   ANS: The battery drops about 3% per hour   (opts: The battery drops about 3% per hour ; The battery lasts 3 hours ; The battery starts at 3% ; The battery gains 3% per hour)
+   EX: Slope −3: battery changes by −3% each hour.
+[m7u12 L2 g4] A point is above the line of fit. Its residual is…
+   ANS: positive   (opts: zero ; positive ; negative ; undefined)
+   EX: Actual > predicted gives a positive residual.
+[m7u12 L3 g0] How many students play sports in total? | Plays sports No sports | Band 18 33 | No band 38 31 
+   ANS: 56 (56)
+   EX: Read and add the needed cells. Answer: 56.
+[m7u12 L3 g1] Of 50 8th graders surveyed, 10 prefer online classes. What percent is that?
+   ANS: 20 (20)
+   EX: 10 ÷ 50 = 0.2 = 20%.
+[m7u12 L3 g2] Is there an association between grade and liking a game? | Likes the game Doesn’t Total | 6th 15 25 40 | 7th 27 13 40 
+   ANS: Yes — the percents are quite different   (opts: Yes — the percents are quite different ; No — the percents are about the same)
+   EX: 6th: 15/40 ≈ 38%. 7th: 27/40 ≈ 68%.
+[m7u12 L3 g3] Of the students who walk to school, 25 are boys and 28 are girls. What fraction of walkers are girls? (Fraction.)
+   ANS: 28/53 (0.528301887)
+   EX: 28 ÷ 53 = (28/53).
+[m7u12 L3 g4] A two-way table shows 80% of dog owners and 78% of non-owners like parks. Is there an association between owning a dog and liking parks?
+   ANS: No, the percents are about the same   (opts: No, the percents are about the same ; Yes, a strong one ; Cannot use percents ; Yes, because 80 > 78)
+   EX: Nearly equal percents → little or no association.
+[m7u12 L3 g5] The segmented bar graph shows what percent of each grade likes a new lunch option. Is there an association between grade and liking it?
+   ANS: No — the percents are about the same   (opts: No — the percents are about the same ; Yes — the percents are quite different)
+   EX: 7th: 73% yes. 8th: 74% yes. Nearly equal percents → no association.
+[m7u12 L3 g6] In a two-way table, 34 dog owners said “yes” and 19 said “no.” In a segmented bar graph, what percent of the dog owners’ bar is “yes”? (Round to the nearest whole percent.)
+   ANS: 64 (64)
+   EX: 34 ÷ 53 ≈ 0.64 → 64%.
+holes 0

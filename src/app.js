@@ -12,7 +12,7 @@ const fmtN=n=>Number(n).toLocaleString('en-US');
 // ---------- curriculum index ----------
 UNITS.forEach((u,ui)=>{u.idx=ui;u.L.forEach((l,i)=>{l.id=u.id+'l'+(i+1);l.u=u;l.i=i})});
 const LESSONS=UNITS.flatMap(u=>u.L);
-const SEQ=[];UNITS.forEach(u=>{u.L.forEach(l=>SEQ.push({k:'L',id:l.id,l,u}));SEQ.push({k:'B',id:u.id+'b',u})});
+const SEQ=[];UNITS.forEach(u=>{if(u.vid)SEQ.push({k:'V',id:u.id+'v',u});u.L.forEach(l=>SEQ.push({k:'L',id:l.id,l,u}));SEQ.push({k:'B',id:u.id+'b',u})});
 const COURSES={m6:{name:'Math 6 Plus',sub:'Second half · Units 7–12'},m7:{name:'Math 7 Plus',sub:'Full year · Units 1–12'}};
 const EXAM_DAY=new Date(2027,1,15),UNITS_DUE=new Date(2027,1,7);
 const EXAMS=[{id:'e1',t:'Practice Exam 1',d:'36 questions · every unit · about 60 minutes'},{id:'e2',t:'Practice Exam 2',d:'36 new questions · every unit · about 60 minutes'}];
@@ -22,7 +22,7 @@ const EVEREST=29032;
 
 // ---------- state ----------
 const KEY='math-summit-v1';
-const blank=()=>({v:1,name:'',created:today(),updated:0,L:{},B:{},X:{},qa:0,qc:0,xp:0,days:{},bestCombo:0,sound:true});
+const blank=()=>({v:1,name:'',created:today(),updated:0,L:{},B:{},X:{},V:{},qa:0,qc:0,xp:0,days:{},bestCombo:0,sound:true});
 let S=blank();
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(blank(),JSON.parse(raw))}catch(e){}
 let sync='local',dbRef=null,writing=false,again=false,saveT=0;
@@ -32,10 +32,13 @@ async function pushDB(){if(!dbRef)return;if(writing){again=true;return}writing=t
 
 // ---------- progress helpers ----------
 const LS=id=>S.L[id]||{};
-const isDone=it=>it.k==='L'?!!LS(it.id).pass:!!(S.B[it.u.id]||{}).pass;
+const isDone=it=>it.k==='V'?!!(S.V||{})[it.u.id]:it.k==='L'?!!LS(it.id).pass:!!(S.B[it.u.id]||{}).pass;
 const seqIndex=id=>SEQ.findIndex(x=>x.id===id);
 const unlocked=id=>{const i=seqIndex(id);return i<=0||isDone(SEQ[i-1])};
-const unitStarted=u=>unlocked(u.L[0].id);
+const unitStarted=u=>unlocked(u.vid?u.id+'v':u.L[0].id);
+const EMBED=/github\.io$|^localhost$|^127\.|^$/.test(location.hostname);
+const YT=id=>'https://www.youtube.com/watch?v='+id;
+const vidBox=u=>EMBED?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${u.vid}?rel=0" title="Unit ${u.n} overview video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`:'';
 const unitDone=u=>!!(S.B[u.id]||{}).pass;
 const allUnits=()=>UNITS.every(unitDone);
 const doneCount=()=>SEQ.filter(isDone).length+EXAMS.filter(e=>(S.X[e.id]||{}).pass).length;
@@ -58,6 +61,7 @@ const IC={
  back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
  flag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5" fill="currentColor"/></svg>',
  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>',
  shuffle:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>'};
 
 // ---------- sound + confetti ----------
@@ -100,10 +104,10 @@ function Home(){
   <h1>${S.name?`Keep climbing, ${esc(S.name)}`:'Welcome, climber'}</h1>
   <div class="alt">${fmtN(alt)}<small>ft of ${fmtN(EVEREST)}</small></div>
   <div class="pace">${IC.clock}<span>${p.examDays>0?`<b>${p.examDays} days</b> until the Feb 15 exam. `:''}${paceMsg}</span></div>
-  <div class="acts">${nx?`<button class="btn" data-act="open" data-id="${nx.id}">${nx.k==='L'?(LS(nx.id).tries?'Continue':'Start')+': '+esc(nx.l.t):'Boss Climb: Unit '+nx.u.n}</button>`:`<button class="btn" data-act="exam" data-id="${(S.X.e1||{}).tries?'e2':'e1'}">Take a practice exam</button>`}<button class="btn sec" data-act="review" ${LESSONS.some(l=>LS(l.id).pass)?'':'disabled'}>${IC.shuffle.replace('<svg','<svg width="18" height="18"')}Review mix</button></div>
+  <div class="acts">${nx?`<button class="btn" data-act="open" data-id="${nx.id}">${nx.k==='V'?'Watch: Unit '+nx.u.n+' overview video':nx.k==='L'?(LS(nx.id).tries?'Continue':'Start')+': '+esc(nx.l.t):'Boss Climb: Unit '+nx.u.n}</button>`:`<button class="btn" data-act="exam" data-id="${(S.X.e1||{}).tries?'e2':'e1'}">Take a practice exam</button>`}<button class="btn sec" data-act="review" ${LESSONS.some(l=>LS(l.id).pass)?'':'disabled'}>${IC.shuffle.replace('<svg','<svg width="18" height="18"')}Review mix</button></div>
  </div><div class="mtn">${Mountain()}</div></section>
  <div class="stats">
-  <div class="card stat wide"><div class="row"><span>Trail completed</span><b>${Math.round(frac*100)}%</b></div><div class="bar co"><i style="width:${frac*100}%"></i></div><span>${done} of ${TOTAL} steps: ${LESSONS.length} lessons, ${UNITS.length} boss climbs, 2 practice exams</span></div>
+  <div class="card stat wide"><div class="row"><span>Trail completed</span><b>${Math.round(frac*100)}%</b></div><div class="bar co"><i style="width:${frac*100}%"></i></div><span>${done} of ${TOTAL} steps: ${UNITS.length} unit videos, ${LESSONS.length} lessons, ${UNITS.length} boss climbs, 2 practice exams</span></div>
   <div class="card stat wide"><div class="row"><span>Mastery</span><b>${m}%</b></div><div class="bar"><i style="width:${m}%"></i></div><span>Average best quiz score across all lessons</span></div>
   <div class="card stat"><b>${fmtN(S.qa)}</b><span>Questions answered</span></div>
   <div class="card stat"><b>${acc}%</b><span>Accuracy</span></div>
@@ -120,7 +124,7 @@ function Home(){
  <div class="sec-h"><h2>Badges</h2><button class="btn sec sm" data-act="report">Full progress report</button></div>
  <div class="badges">${BADGES.map(b=>{const on=b.ok();return `<div class="card bd ${on?'':'off'}">${medal(b.g,on)}<b>${b.t}</b><small>${b.d}</small></div>`}).join('')}</div>`}
 function Mission(){const items=SEQ.filter(it=>!isDone(it)).slice(0,3);if(!items.length)return '';
- return `<div class="sec-h"><h2>Today’s mission</h2><span class="mut">Each lesson takes about 20–30 minutes</span></div><div class="mission">${items.map((it,i)=>{const open=unlocked(it.id);return `<button class="mi ${it.k==='B'?'boss':''}" data-act="open" data-id="${it.id}" ${open?'':'disabled style="opacity:.55"'}><span class="ico">${open?(it.k==='B'?IC.peak:IC.book):IC.lock}</span><span><b>${it.k==='B'?'Boss Climb: '+esc(it.u.t):esc(it.l.t)}</b><small>Unit ${it.u.n} · ${it.k==='B'?'10 questions · pass with 8':'lesson + 8-question quiz'}</small></span></button>`}).join('')}</div>`}
+ return `<div class="sec-h"><h2>Today’s mission</h2><span class="mut">Each lesson takes about 20–30 minutes</span></div><div class="mission">${items.map((it,i)=>{const open=unlocked(it.id);return `<button class="mi ${it.k==='B'?'boss':''}" data-act="open" data-id="${it.id}" ${open?'':'disabled style="opacity:.55"'}><span class="ico">${open?(it.k==='B'?IC.peak:it.k==='V'?IC.play:IC.book):IC.lock}</span><span><b>${it.k==='B'?'Boss Climb: '+esc(it.u.t):it.k==='V'?'Watch: '+esc(it.u.t)+' overview':esc(it.l.t)}</b><small>Unit ${it.u.n} · ${it.k==='B'?'10 questions · pass with 8':it.k==='V'?'about 5-minute video':'lesson, try one, 8-question quiz'}</small></span></button>`}).join('')}</div>`}
 function UnitCard(u){const open=unitStarted(u),d=unitDone(u),nx=nextItem(),cur=nx&&nx.u===u;const passed=u.L.filter(l=>LS(l.id).pass).length;const st=u.L.reduce((a,l)=>a+(LS(l.id).stars||0),0);
  return `<button class="uc ${open?'':'locked'} ${d?'done':''} ${cur?'cur':''}" data-act="unit" data-id="${u.id}" ${open?'':'aria-disabled="true"'}>${d?`<span class="badge-ok">${IC.check.replace('fill="none"','fill="none" stroke="#fff"')}</span>`:open?'':`<span class="badge-lock">${IC.lock}</span>`}
  <span class="n">${COURSES[u.c].name} · Unit ${u.n}</span><h4>${esc(u.t)}</h4><div class="bar"><i style="width:${(passed+(d?1:0))/(u.L.length+1)*100}%"></i></div>
@@ -154,7 +158,7 @@ function UnitV(){const u=UNITS.find(x=>x.id===view.id);const passed=u.L.filter(l
  return `<button class="back" data-act="home">${IC.back}All units</button>
  <section class="card uhead"><div><span style="font-weight:800;opacity:.85">${COURSES[u.c].name} · Unit ${u.n}</span><h1>${esc(u.t)}</h1><p>${esc(u.blurb)}</p></div>
  <svg class="ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="10"/><circle cx="50" cy="50" r="42" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="${frac*264} 264" transform="rotate(-90 50 50)"/><text x="50" y="57" text-anchor="middle" font-family="Fredoka,Nunito,sans-serif" font-weight="700" font-size="22" fill="#fff">${Math.round(frac*100)}%</text></svg></section>
- <ol class="path">${u.L.map((l,i)=>{const s=LS(l.id),op=unlocked(l.id),d=!!s.pass;return `<li class="step ${d?'done':op?'open':'locked'}"><span class="dot">${d?IC.check.replace('fill="none"','fill="none" stroke="#fff"'):op?i+1:IC.lock}</span>
+ <ol class="path">${u.vid?(()=>{const w=!!(S.V||{})[u.id],op=unlocked(u.id+'v');return `<li class="step ${w?'done':op?'open':'locked'}"><span class="dot">${w?IC.check.replace('fill="none"','fill="none" stroke="#fff"'):IC.play}</span><div class="card sbox"><div class="tt"><h3>Start here: Unit ${u.n} overview video</h3><p>${w?'Watched ✓ — rewatch anytime':'About 5 minutes, from WCPSS. Watch it, then tap “I watched it” to unlock Lesson 1.'}</p></div>${(!w||view.showVid)&&op?vidBox(u):''}<div class="acts">${EMBED?(w&&!view.showVid?`<button class="btn sm sec" data-act="showvid">Rewatch</button>`:''):`<a class="btn sm ${w?'sec':''}" href="${YT(u.vid)}" target="_blank" rel="noopener">${IC.play.replace('<svg','<svg width="16" height="16"')} Watch on YouTube</a>`}${!w&&op?`<button class="btn sm te" data-act="watched" data-id="${u.id}">I watched it</button>`:''}</div></div></li>`})():''}${u.L.map((l,i)=>{const s=LS(l.id),op=unlocked(l.id),d=!!s.pass;return `<li class="step ${d?'done':op?'open':'locked'}"><span class="dot">${d?IC.check.replace('fill="none"','fill="none" stroke="#fff"'):op?i+1:IC.lock}</span>
   <div class="card sbox"><div class="tt"><h3>${i+1}. ${esc(l.t)}</h3><p>${d?`Best ${Math.round((s.best||0)*8)}/8 · ${s.tries} attempt${s.tries>1?'s':''}`:op?(s.tries?`Best so far ${Math.round((s.best||0)*8)}/8 — need 6 to pass`:'About 25 minutes · lesson + 8 questions'):'Pass the step before to unlock'}${s.pq?` · ${s.pq} extra practice`:''}</p></div>
   ${d?starRow(s.stars||0):''}<div class="acts">${op?`<button class="btn sm ${d?'sec':''}" data-act="lesson" data-id="${l.id}">${d?'Review':s.tries?'Try again':'Start'}</button>${s.tries?`<button class="btn sm sec" data-act="quiz" data-id="${l.id}">Quiz</button>`:''}${d?`<button class="btn sm te" data-act="practice" data-id="${l.id}">+5 practice</button>`:''}`:''}</div></div></li>`}).join('')}
  <li class="step boss ${b.pass?'done':unlocked(u.id+'b')?'open':'locked'}"><span class="dot">${b.pass?IC.check.replace('fill="none"','fill="none" stroke="#fff"'):IC.peak}</span><div class="card sbox"><div class="tt"><h3>Boss Climb</h3><p>${b.pass?`Conquered with ${Math.round(b.best*10)}/10${b.out?' (tested out)':''}`:'10 mixed questions from the whole unit. Get 8 right to reach camp and unlock the next unit.'}</p></div>
@@ -162,11 +166,18 @@ function UnitV(){const u=UNITS.find(x=>x.id===view.id);const passed=u.L.filter(l
  ${canTest&&!unlocked(u.id+'b')?`<div class="card" style="padding:18px;margin-top:8px;display:flex;gap:14px;align-items:center;flex-wrap:wrap"><div style="flex:1 1 260px"><b>Already know this unit?</b><p class="mut" style="margin:4px 0 0;font-weight:600">Take the boss climb as a test-out. Score 9 or 10 out of 10 and every lesson in this unit is marked complete.</p></div><button class="btn sec sm" data-act="testout" data-id="${u.id}">Try to test out</button></div>`:''}`}
 
 // ---------- lesson view ----------
-function LessonV(){const l=LESSONS.find(x=>x.id===view.id),i=view.card||0,c=l.cards[i],last=i===l.cards.length-1;
+function WarmV(l){if(!view.wu)view.wu={q:P(l.g)(),sel:null,done:false,hint:false};const w=view.wu,q=w.q;let ans='';
+ if(q.t==='mc')ans=`<div class="opts">${q.ch.map((c,k)=>{let cls='';if(w.done){if(c===q.a)cls='right';else if(c===w.sel)cls='wrong'}else if(c===w.sel)cls='sel';return `<button class="opt ${cls}" data-act="wpick" data-k="${k}" ${w.done?'disabled':''}><span class="k">${'ABCD'[k]}</span><span>${c}</span></button>`}).join('')}</div>`;
+ else ans=`<div class="numin">${q.pre?`<span>${q.pre}</span>`:''}<input id="wi" type="text" autocomplete="off" aria-label="Your answer" value="${esc(w.sel??'')}" class="${w.done?(w.ok?'right':'wrong'):''}" ${w.done?'disabled':''}>${q.post?`<span>${q.post}</span>`:''}</div>`;
+ const fb=w.done?`<div class="fb ${w.ok?'ok':'no'}"><h4>${w.ok?'You’ve got it!':'Let’s look at how it works'}</h4>${w.ok?'':`<p style="margin:0 0 6px"><b>Answer: ${q.t==='mc'?q.a:(q.pre||'')+q.show+(q.post||'')}</b></p>`}<p style="margin:0">${q.ex}</p></div>`:w.hint?`<div class="fb" style="background:var(--te-soft)"><h4 style="color:var(--te)">Worked solution</h4><p style="margin:0">${q.ex}</p><p class="mut" style="margin:8px 0 0;font-weight:700">Now enter the answer yourself.</p></div>`:'';
+ return `<section class="card lcard"><p class="mut" style="margin:0 0 6px;font-weight:800">${esc(l.t)} · Try one together</p><h2>Your turn</h2><p class="mut" style="font-weight:600;margin-top:-6px">This one doesn’t count. Stuck? Tap “Show me how.”</p><div class="qq">${q.q}</div>${q.fig?`<div class="figw">${q.fig}</div>`:''}${ans}${fb}
+ <div class="qfoot"><span>${!w.done&&!w.hint?'<button class="btn sm sec" data-act="whint">Show me how</button>':''}${w.done?'<button class="btn sm sec" data-act="wnew">Try another</button>':''}</span>${w.done?'':'<button class="btn" data-act="wcheck">Check</button>'}</div></section>`}
+function LessonV(){const l=LESSONS.find(x=>x.id===view.id),n=l.cards.length,i=Math.min(view.card||0,n),warm=i===n,c=l.cards[Math.min(i,n-1)],last=warm;
+ if(warm)return `<div class="lesson"><button class="back" data-act="unit" data-id="${l.u.id}">${IC.back}Unit ${l.u.n}: ${esc(l.u.t)}</button><div class="pips">${l.cards.map(()=>'<i class="on"></i>').join('')}<i class="on"></i><i></i></div>${WarmV(l)}<div class="lnav"><button class="btn sec" data-act="card" data-d="-1">Back to the lesson</button><button class="btn" data-act="quiz" data-id="${l.id}">Start the quiz (8 questions)</button></div></div>`;
  return `<div class="lesson"><button class="back" data-act="unit" data-id="${l.u.id}">${IC.back}Unit ${l.u.n}: ${esc(l.u.t)}</button>
- <div class="pips">${l.cards.map((_,k)=>`<i class="${k<=i?'on':''}"></i>`).join('')}<i></i></div>
- <section class="card lcard"><p class="mut" style="margin:0 0 6px;font-weight:800">${esc(l.t)} · ${i+1} of ${l.cards.length}</p><h2>${c[0]}</h2><div class="figw">${c[1]}</div></section>
- <div class="lnav"><button class="btn sec" data-act="card" data-d="-1" ${i?'':'disabled'}>Back</button>${last?`<button class="btn" data-act="quiz" data-id="${l.id}">Start the quiz (8 questions)</button>`:`<button class="btn" data-act="card" data-d="1">Next</button>`}</div>
+ <div class="pips">${l.cards.map((_,k)=>`<i class="${k<=i?'on':''}"></i>`).join('')}<i></i><i></i></div>
+ <section class="card lcard"><p class="mut" style="margin:0 0 6px;font-weight:800">${esc(l.t)} · ${i+1} of ${l.cards.length}${l.u.vid?` · <a href="${YT(l.u.vid)}" target="_blank" rel="noopener" style="color:var(--te)">unit video ↗</a>`:''}</p><h2>${c[0]}</h2><div class="figw">${c[1]}</div></section>
+ <div class="lnav"><button class="btn sec" data-act="card" data-d="-1" ${i?'':'disabled'}>Back</button>${i===n-1?`<button class="btn" data-act="card" data-d="1">Try one together</button>`:`<button class="btn" data-act="card" data-d="1">Next</button>`}</div>
  ${!last&&LS(l.id).tries?`<p style="text-align:right"><button class="back" data-act="quiz" data-id="${l.id}">Skip to quiz →</button></p>`:''}</div>`}
 
 // ---------- quiz engine ----------
@@ -243,10 +254,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
  case'home':go({name:'home'});break;
  case'report':go({name:'report'});break;
  case'unit':{const u=UNITS.find(x=>x.id===id);if(u&&unitStarted(u))go({name:'unit',id});else toast('Finish the unit before this one to unlock it.');break}
- case'open':{const it=SEQ.find(x=>x.id===id);if(!it)break;if(it.k==='B')go({name:'unit',id:it.u.id});else go({name:'lesson',id,card:0});break}
+ case'open':{const it=SEQ.find(x=>x.id===id);if(!it)break;if(it.k!=='L')go({name:'unit',id:it.u.id});else go({name:'lesson',id,card:0});break}
  case'lessonhome':go({name:'lesson',id,card:0});break;
  case'lesson':go({name:'lesson',id,card:0});break;
- case'card':view.card=Math.max(0,(view.card||0)+ +b.dataset.d);render();scrollTo({top:0});break;
+ case'card':view.card=Math.max(0,(view.card||0)+ +b.dataset.d);view.wu=null;render();scrollTo({top:0});break;
  case'quiz':if(unlocked(id))startQuiz('lesson',id);break;
  case'practice':startQuiz('practice',id);break;
  case'boss':startQuiz('boss',id);break;
@@ -256,6 +267,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
  case'pick':{const q=Q.items[Q.i];Q.ans[Q.i]=q.ch[+b.dataset.k];beep('tap');render();break}
  case'key':{const i=$('#ai');if(!i)break;const v=b.dataset.v;if(v==='⌫')i.value=i.value.slice(0,-1);else i.value+=v;Q.ans[Q.i]=i.value;i.focus();const c=$('[data-act=check]');if(c)c.disabled=!i.value;break}
  case'check':doCheck();break;
+ case'watched':S.V=S.V||{};S.V[id]=true;S.xp+=20;save();beep('ok');toast('Lesson 1 unlocked — +20 XP');view.showVid=false;render();break;
+ case'showvid':view.showVid=true;render();break;
+ case'wpick':{if(view.wu&&!view.wu.done){view.wu.sel=view.wu.q.ch[+b.dataset.k];beep('tap');render()}break}
+ case'whint':if(view.wu){view.wu.hint=true;render()}break;
+ case'wnew':{const l=LESSONS.find(x=>x.id===view.id);view.wu=null;render();break}
+ case'wcheck':{const w=view.wu;if(!w)break;const inp=$('#wi');if(inp)w.sel=inp.value;if(w.sel==null||w.sel==='')break;w.ok=checkAns(w.q,w.sel);w.done=true;beep(w.ok?'ok':'no');render();break}
  case'next':{const inp=$('#ai');if(inp&&Q.mode==='exam')Q.ans[Q.i]=inp.value;if(Q.i<Q.items.length-1){Q.i++;render()}else finish();break}
  case'prev':{const inp=$('#ai');if(inp)Q.ans[Q.i]=inp.value;Q.i=Math.max(0,Q.i-1);render();break}
  case'jump':{const inp=$('#ai');if(inp)Q.ans[Q.i]=inp.value;Q.i=+b.dataset.k;render();break}
@@ -275,6 +292,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
 document.addEventListener('input',e=>{if(e.target.id==='ai'&&Q){Q.ans[Q.i]=e.target.value;const c=$('[data-act=check]');if(c)c.disabled=!e.target.value.trim()}});
 document.addEventListener('keydown',e=>{if($('#layer').innerHTML){if(e.key==='Escape')closeModal();return}
  if(view.name==='quiz'&&Q){const q=Q.items[Q.i];if(e.key==='Enter'){e.preventDefault();const btn=$('[data-act=check]')||$('[data-act=next]')||$('[data-act=submit]');if(btn&&!btn.disabled)btn.click()}else if(q.t==='mc'&&document.activeElement.id!=='ai'&&/^[1-4a-dA-D]$/.test(e.key)){const k=/\d/.test(e.key)?+e.key-1:'abcd'.indexOf(e.key.toLowerCase());const o=document.querySelectorAll('[data-act=pick]')[k];if(o&&!o.disabled)o.click()}}
- else if(view.name==='lesson'){if(e.key==='ArrowRight'){const n=$('[data-act=card][data-d="1"]')||$('.lnav [data-act=quiz]');if(n)n.click()}if(e.key==='ArrowLeft'){const p=$('[data-act=card][data-d="-1"]');if(p&&!p.disabled)p.click()}}});
+ else if(view.name==='lesson'){if(document.activeElement&&document.activeElement.id==='wi'){if(e.key==='Enter'){e.preventDefault();const c=$('[data-act=wcheck]');if(c)c.click()}return}if(e.key==='Enter'&&view.wu&&!view.wu.done&&view.wu.sel!=null){const c=$('[data-act=wcheck]');if(c)c.click();return}if(e.key==='ArrowRight'){const n=$('[data-act=card][data-d="1"]')||$('.lnav [data-act=quiz]');if(n)n.click()}if(e.key==='ArrowLeft'){const p=$('[data-act=card][data-d="-1"]');if(p&&!p.disabled)p.click()}}});
 render();
 }
