@@ -874,7 +874,7 @@ g:[
 ()=>{const a=R(3,12),b=R(3,12);return mc(`Two sides of a triangle are ${a} and ${b}. Which could be the third side?`,String(Math.abs(a-b)+1),[String(a+b),String(a+b+2),String(Math.abs(a-b))],`The third side must be between ${Math.abs(a-b)} and ${a+b} (not equal to either). ${Math.abs(a-b)+1} works.`)},
 ()=>{const x=R(10,40),k=2;const third=180-x-k*x;if(third<=0)return num('Angles x, 2x, 3x. Find x.',30,'6x = 180');return num(`A triangle has angles x°, ${k}x°, and ${third}°. Find x.`,x,`x + ${k}x + ${third} = 180 → ${k+1}x = ${180-third} → x = ${x}.`)},
 bank([
-['Which information makes exactly ONE triangle?','Side lengths 5, 6, and 7',['Angles 40°, 60°, 80°','Angles 90°, 90°, 0°','Side lengths 2, 3, 6'],'Three valid side lengths fix one triangle. Three angles alone allow many sizes.'],
+['Can side lengths 2, 3, and 6 make a triangle?','No',['Yes'],'2 + 3 = 5, which is not more than 6. The two short sides can’t reach.',1],
 ['A triangle has two 45° angles. What is the third angle?','90°',['45°','60°','135°'],'180 − 45 − 45 = 90°.'],
 ['Can a triangle have two right angles?','No',['Yes','Only if it is large','Only if isosceles'],'Two right angles already sum to 180°, leaving 0° for the third.']]),
 ]},
